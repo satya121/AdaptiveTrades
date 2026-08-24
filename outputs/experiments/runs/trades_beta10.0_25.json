@@ -1,0 +1,22 @@
+{
+  "defense_method": "trades",
+  "beta": 10.0,
+  "best_epoch": 25,
+  "best_robust_proxy_accuracy": 47.2,
+  "best_clean_test_accuracy": 73.3,
+  "best_checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_trades_beta10.0.pth",
+  "last_checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_trades_beta10.0_last.pth",
+  "total_training_seconds": 15103.2,
+  "last_epoch": {
+    "epoch": 30,
+    "beta": 10.0,
+    "learning_rate": 1e-05,
+    "total_loss": 1.3137,
+    "natural_ce_loss": 1.0134,
+    "robust_kl_loss": 0.03,
+    "clean_train_accuracy": 75.53,
+    "clean_test_accuracy": 73.52,
+    "robust_proxy_accuracy": 46.9,
+    "epoch_seconds": 602.5
+  }
+}

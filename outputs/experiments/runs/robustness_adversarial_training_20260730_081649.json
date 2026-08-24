@@ -1,0 +1,45 @@
+{
+  "checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_at.pth",
+  "model_type": "adversarial_training",
+  "checkpoint_epoch": 25,
+  "checkpoint_metadata": {
+    "defense_method": "adversarial_training",
+    "clean_test_accuracy_at_save": 77.59,
+    "robust_proxy_accuracy_at_save": 48.7
+  },
+  "device": "mps",
+  "timestamp": "2026-07-30T08:16:49.405820+00:00",
+  "evaluation_attack": {
+    "fgsm_epsilon": 0.031,
+    "pgd_epsilon": 0.031,
+    "pgd_alpha": 0.007,
+    "pgd_steps": 20,
+    "pgd_restarts": 5,
+    "random_start": true
+  },
+  "asr_definition": "fooled_among_clean_correct",
+  "evaluation_scope": "full_test_set",
+  "clean": {
+    "accuracy": 77.59,
+    "precision": 0.7731,
+    "recall": 0.7759,
+    "f1": 0.7712
+  },
+  "fgsm": {
+    "adversarial_accuracy": 52.03,
+    "asr": 32.94,
+    "precision": 0.5097,
+    "recall": 0.5203,
+    "f1": 0.5118
+  },
+  "pgd": {
+    "adversarial_accuracy": 46.96,
+    "asr": 39.49,
+    "precision": 0.4554,
+    "recall": 0.4696,
+    "f1": 0.4587
+  },
+  "num_test_samples": 10112,
+  "evaluation_seconds": 5147.8,
+  "max_parameter_difference": 0.0
+}

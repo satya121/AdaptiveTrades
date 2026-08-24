@@ -1,0 +1,10 @@
+2026-07-18 17:06:14 | INFO     | utils.seed | Random seed set to 42
+2026-07-18 17:06:14 | INFO     | verify_data | Starting data loading verification (Step 2.5)...
+2026-07-18 17:06:14 | INFO     | verify_data | First run downloads CIFAR-10 (~163 MB). Please wait until it finishes.
+2026-07-18 17:06:14 | INFO     | data.download | Downloading CIFAR-10 (~163 MB). Please wait — do not interrupt.
+2026-07-18 17:46:41 | ERROR    | verify_data | Failed to download CIFAR-10.
+Option 1 — retry:  rm -rf data/cifar-10 && python scripts/verify_data.py
+Option 2 — manual: download in browser:
+  https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz
+  Save as: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-python.tar.gz
+  Then run: python scripts/verify_data.py

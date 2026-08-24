@@ -1,0 +1,49 @@
+2026-07-30 10:50:40 | INFO     | utils.seed | Random seed set to 42
+2026-07-30 10:50:40 | INFO     | utils.device | Using device: mps
+2026-07-30 10:50:40 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-30 10:50:41 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-30 10:50:42 | INFO     | evaluate_robustness | Loaded checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth (epoch 48, saved acc 90.88%)
+2026-07-30 10:50:42 | INFO     | evaluation.robustness | Evaluating clean accuracy (full_test_set)...
+2026-07-30 10:50:59 | INFO     | evaluation.robustness | Running FGSM robustness evaluation...
+2026-07-30 10:51:09 | INFO     | evaluation.robustness |   FGSM batch 10/79
+2026-07-30 10:51:16 | INFO     | evaluation.robustness |   FGSM batch 20/79
+2026-07-30 10:51:23 | INFO     | evaluation.robustness |   FGSM batch 30/79
+2026-07-30 10:51:30 | INFO     | evaluation.robustness |   FGSM batch 40/79
+2026-07-30 10:51:37 | INFO     | evaluation.robustness |   FGSM batch 50/79
+2026-07-30 10:51:44 | INFO     | evaluation.robustness |   FGSM batch 60/79
+2026-07-30 10:51:51 | INFO     | evaluation.robustness |   FGSM batch 70/79
+2026-07-30 10:51:58 | INFO     | evaluation.robustness |   FGSM batch 79/79
+2026-07-30 10:51:58 | INFO     | evaluation.robustness | Running PGD robustness evaluation...
+2026-07-30 10:59:32 | INFO     | evaluation.robustness |   PGD batch 10/79
+2026-07-30 11:09:14 | INFO     | evaluation.robustness |   PGD batch 20/79
+2026-07-30 11:17:47 | INFO     | evaluation.robustness |   PGD batch 30/79
+2026-07-30 11:26:15 | INFO     | evaluation.robustness |   PGD batch 40/79
+2026-07-30 11:34:44 | INFO     | evaluation.robustness |   PGD batch 50/79
+2026-07-30 11:44:49 | INFO     | evaluation.robustness |   PGD batch 60/79
+2026-07-30 11:55:17 | INFO     | evaluation.robustness |   PGD batch 70/79
+2026-07-30 12:02:17 | INFO     | evaluation.robustness |   PGD batch 79/79
+2026-07-30 12:02:18 | INFO     | evaluate_robustness | Robustness result saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/experiments/runs/robustness_natural_20260730_063218.json
+2026-07-30 12:02:18 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-30 12:02:20 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-30 12:02:22 | INFO     | evaluate_robustness | Loaded checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_at.pth (epoch 25, saved acc 77.59%)
+2026-07-30 12:02:22 | INFO     | evaluation.robustness | Evaluating clean accuracy (full_test_set)...
+2026-07-30 12:02:35 | INFO     | evaluation.robustness | Running FGSM robustness evaluation...
+2026-07-30 12:02:42 | INFO     | evaluation.robustness |   FGSM batch 10/79
+2026-07-30 12:02:49 | INFO     | evaluation.robustness |   FGSM batch 20/79
+2026-07-30 12:02:55 | INFO     | evaluation.robustness |   FGSM batch 30/79
+2026-07-30 12:03:02 | INFO     | evaluation.robustness |   FGSM batch 40/79
+2026-07-30 12:03:09 | INFO     | evaluation.robustness |   FGSM batch 50/79
+2026-07-30 12:03:16 | INFO     | evaluation.robustness |   FGSM batch 60/79
+2026-07-30 12:03:23 | INFO     | evaluation.robustness |   FGSM batch 70/79
+2026-07-30 12:03:29 | INFO     | evaluation.robustness |   FGSM batch 79/79
+2026-07-30 12:03:29 | INFO     | evaluation.robustness | Running PGD robustness evaluation...
+2026-07-30 12:14:07 | INFO     | evaluation.robustness |   PGD batch 10/79
+2026-07-30 12:25:08 | INFO     | evaluation.robustness |   PGD batch 20/79
+2026-07-30 12:36:27 | INFO     | evaluation.robustness |   PGD batch 30/79
+2026-07-30 12:47:33 | INFO     | evaluation.robustness |   PGD batch 40/79
+2026-07-30 12:58:37 | INFO     | evaluation.robustness |   PGD batch 50/79
+2026-07-30 13:09:41 | INFO     | evaluation.robustness |   PGD batch 60/79
+2026-07-30 13:21:05 | INFO     | evaluation.robustness |   PGD batch 70/79
+2026-07-30 13:29:55 | INFO     | evaluation.robustness |   PGD batch 79/79
+2026-07-30 13:29:55 | INFO     | evaluate_robustness | Robustness result saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/experiments/runs/robustness_adversarial_training_20260730_075955.json
+2026-07-30 13:29:55 | INFO     | evaluate_robustness | Comparison saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/experiments/runs/robustness_comparison_20260730_075955.json

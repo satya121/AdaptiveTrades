@@ -1,0 +1,15 @@
+2026-07-18 15:41:13 | INFO     | utils.seed | Random seed set to 42
+2026-07-18 15:41:13 | INFO     | verify_data | Starting data loading verification (Step 2.5)...
+2026-07-18 15:41:13 | INFO     | data.download | Downloading CIFAR-10 (attempt 1/3) from https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz ...
+2026-07-18 15:44:48 | INFO     | data.download | Download progress: 9% (15 / 162 MB)
+2026-07-18 15:48:14 | INFO     | data.download | Download progress: 19% (31 / 162 MB)
+2026-07-18 15:51:42 | INFO     | data.download | Download progress: 29% (48 / 162 MB)
+2026-07-18 15:55:00 | INFO     | data.download | Download progress: 39% (64 / 162 MB)
+2026-07-18 15:58:34 | INFO     | data.download | Download progress: 49% (80 / 162 MB)
+2026-07-18 16:02:17 | INFO     | data.download | Download progress: 59% (96 / 162 MB)
+2026-07-18 16:06:35 | INFO     | data.download | Download progress: 69% (113 / 162 MB)
+2026-07-18 16:10:50 | INFO     | data.download | Download progress: 79% (129 / 162 MB)
+2026-07-18 16:15:07 | INFO     | data.download | Download progress: 89% (145 / 162 MB)
+2026-07-18 16:19:31 | INFO     | data.download | Download progress: 99% (161 / 162 MB)
+2026-07-18 16:19:57 | WARNING  | data.download | Downloaded file failed checksum (attempt 1/3).
+2026-07-18 16:19:57 | INFO     | data.download | Downloading CIFAR-10 (attempt 2/3) from https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz ...

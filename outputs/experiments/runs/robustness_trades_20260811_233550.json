@@ -1,0 +1,45 @@
+{
+  "checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_trades_adaptive_target023_best.pth",
+  "model_type": "trades",
+  "checkpoint_epoch": 30,
+  "checkpoint_metadata": {
+    "defense_method": "trades",
+    "clean_test_accuracy_at_save": 74.87,
+    "robust_proxy_accuracy_at_save": 47.7
+  },
+  "device": "mps",
+  "timestamp": "2026-08-11T23:35:50.792580+00:00",
+  "evaluation_attack": {
+    "fgsm_epsilon": 0.031,
+    "pgd_epsilon": 0.031,
+    "pgd_alpha": 0.007,
+    "pgd_steps": 20,
+    "pgd_restarts": 5,
+    "random_start": true
+  },
+  "asr_definition": "fooled_among_clean_correct",
+  "evaluation_scope": "full_test_set",
+  "clean": {
+    "accuracy": 74.87,
+    "precision": 0.7472,
+    "recall": 0.7487,
+    "f1": 0.7465
+  },
+  "fgsm": {
+    "adversarial_accuracy": 49.87,
+    "asr": 33.39,
+    "precision": 0.4972,
+    "recall": 0.4987,
+    "f1": 0.4961
+  },
+  "pgd": {
+    "adversarial_accuracy": 46.88,
+    "asr": 37.38,
+    "precision": 0.4675,
+    "recall": 0.4688,
+    "f1": 0.4662
+  },
+  "num_test_samples": 10000,
+  "evaluation_seconds": 1040.6,
+  "max_parameter_difference": 0.0
+}

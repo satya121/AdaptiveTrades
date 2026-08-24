@@ -1,0 +1,6 @@
+2026-07-29 16:47:31 | INFO     | utils.seed | Random seed set to 42
+2026-07-29 16:47:32 | INFO     | utils.device | Using device: mps
+2026-07-29 16:47:32 | INFO     | main | Project scaffold verified successfully.
+2026-07-29 16:47:32 | INFO     | main | Device: mps
+2026-07-29 16:47:32 | INFO     | main | Config sections: seed, device, paths, data, model, training, attack, training_attack, evaluation_attack, defense, detection, evaluation, logging
+2026-07-29 16:47:32 | INFO     | main | Next step: implement the data module (Step 2).

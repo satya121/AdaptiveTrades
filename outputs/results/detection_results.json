@@ -1,0 +1,39 @@
+{
+  "method": "mahalanobis",
+  "threshold": 282.946693,
+  "target_fpr": 0.05,
+  "train_samples": 5000,
+  "attacks": {
+    "fgsm": {
+      "accuracy": 49.97,
+      "tpr": 4.92,
+      "fpr": 4.99,
+      "precision": 0.4965,
+      "recall": 0.0492,
+      "f1": 0.0895,
+      "tp": 492,
+      "tn": 9501,
+      "fp": 499,
+      "fn": 9508,
+      "auc": 0.4807,
+      "clean_score_mean": 162.6764,
+      "adv_score_mean": 159.3347
+    },
+    "pgd": {
+      "accuracy": 97.23,
+      "tpr": 99.45,
+      "fpr": 4.99,
+      "precision": 0.9522,
+      "recall": 0.9945,
+      "f1": 0.9729,
+      "tp": 9945,
+      "tn": 9501,
+      "fp": 499,
+      "fn": 55,
+      "auc": 0.9987,
+      "clean_score_mean": 162.6764,
+      "adv_score_mean": 1478.4457
+    }
+  },
+  "checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth"
+}

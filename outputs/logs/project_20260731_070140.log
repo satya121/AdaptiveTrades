@@ -1,0 +1,272 @@
+2026-07-31 07:01:40 | INFO     | utils.seed | Random seed set to 42
+2026-07-31 07:01:40 | INFO     | utils.device | Using device: mps
+2026-07-31 07:01:40 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-31 07:01:41 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-31 07:01:41 | INFO     | defend | Device: mps
+2026-07-31 07:01:41 | INFO     | defend | Defense method: trades
+2026-07-31 07:01:41 | INFO     | defend | Beta: 10.0
+2026-07-31 07:01:41 | INFO     | defend | Best checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_trades_beta10.0.pth
+2026-07-31 07:01:41 | INFO     | defend | Last checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_trades_beta10.0_last.pth
+2026-07-31 07:01:41 | INFO     | defend | Training from scratch (no init checkpoint).
+2026-07-31 07:01:42 | INFO     | defense.trades | Starting TRADES training on mps (beta=10.0)
+2026-07-31 07:01:42 | INFO     | defense.trades | Robust proxy subset: 1000 fixed test samples (seed=42)
+2026-07-31 07:01:42 | INFO     | defense.trades | Epoch 1/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 07:03:50 | INFO     | defense.trades |   batch 100/391 | total: 2.1047 | ce: 1.9881 | kl: 0.0117 | clean acc: 32.85%
+2026-07-31 07:05:56 | INFO     | defense.trades |   batch 200/391 | total: 2.0472 | ce: 1.9272 | kl: 0.0120 | clean acc: 34.83%
+2026-07-31 07:08:04 | INFO     | defense.trades |   batch 300/391 | total: 2.0066 | ce: 1.8787 | kl: 0.0128 | clean acc: 36.58%
+2026-07-31 07:09:58 | INFO     | defense.trades |   batch 391/391 | total: 1.9811 | ce: 1.8484 | kl: 0.0133 | clean acc: 38.05%
+2026-07-31 07:09:58 | INFO     | defense.trades | Epoch 1/30 — evaluating clean test accuracy...
+2026-07-31 07:10:02 | INFO     | defense.trades | Epoch 1/30 summary | lr: 0.001000 | total: 1.9811 | ce: 1.8484 | kl: 0.0133 | clean train: 38.05% | clean test: 46.44% | robust proxy: n/a | epoch time: 500.2s
+2026-07-31 07:10:02 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 07:10:02 | INFO     | defense.trades | Epoch 2/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 07:12:07 | INFO     | defense.trades |   batch 100/391 | total: 1.8640 | ce: 1.7037 | kl: 0.0160 | clean acc: 44.73%
+2026-07-31 07:14:11 | INFO     | defense.trades |   batch 200/391 | total: 1.8548 | ce: 1.6913 | kl: 0.0163 | clean acc: 45.10%
+2026-07-31 07:16:15 | INFO     | defense.trades |   batch 300/391 | total: 1.8417 | ce: 1.6742 | kl: 0.0167 | clean acc: 45.95%
+2026-07-31 07:18:08 | INFO     | defense.trades |   batch 391/391 | total: 1.8329 | ce: 1.6629 | kl: 0.0170 | clean acc: 46.58%
+2026-07-31 07:18:08 | INFO     | defense.trades | Epoch 2/30 — evaluating clean test accuracy...
+2026-07-31 07:18:12 | INFO     | defense.trades | Epoch 2/30 summary | lr: 0.001000 | total: 1.8329 | ce: 1.6629 | kl: 0.0170 | clean train: 46.58% | clean test: 50.59% | robust proxy: n/a | epoch time: 489.9s
+2026-07-31 07:18:12 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 07:18:12 | INFO     | defense.trades | Epoch 3/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 07:20:16 | INFO     | defense.trades |   batch 100/391 | total: 1.7939 | ce: 1.6097 | kl: 0.0184 | clean acc: 49.05%
+2026-07-31 07:22:22 | INFO     | defense.trades |   batch 200/391 | total: 1.7820 | ce: 1.5952 | kl: 0.0187 | clean acc: 50.54%
+2026-07-31 07:24:27 | INFO     | defense.trades |   batch 300/391 | total: 1.7758 | ce: 1.5862 | kl: 0.0190 | clean acc: 51.09%
+2026-07-31 07:26:22 | INFO     | defense.trades |   batch 391/391 | total: 1.7697 | ce: 1.5777 | kl: 0.0192 | clean acc: 51.61%
+2026-07-31 07:26:22 | INFO     | defense.trades | Epoch 3/30 — evaluating clean test accuracy...
+2026-07-31 07:26:25 | INFO     | defense.trades | Epoch 3/30 summary | lr: 0.001000 | total: 1.7697 | ce: 1.5777 | kl: 0.0192 | clean train: 51.61% | clean test: 54.00% | robust proxy: n/a | epoch time: 493.8s
+2026-07-31 07:26:25 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 07:26:25 | INFO     | defense.trades | Epoch 4/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 07:28:33 | INFO     | defense.trades |   batch 100/391 | total: 1.7300 | ce: 1.5202 | kl: 0.0210 | clean acc: 55.42%
+2026-07-31 07:30:39 | INFO     | defense.trades |   batch 200/391 | total: 1.7315 | ce: 1.5236 | kl: 0.0208 | clean acc: 55.12%
+2026-07-31 07:32:45 | INFO     | defense.trades |   batch 300/391 | total: 1.7292 | ce: 1.5212 | kl: 0.0208 | clean acc: 55.03%
+2026-07-31 07:34:40 | INFO     | defense.trades |   batch 391/391 | total: 1.7242 | ce: 1.5157 | kl: 0.0209 | clean acc: 55.30%
+2026-07-31 07:34:40 | INFO     | defense.trades | Epoch 4/30 — evaluating clean test accuracy...
+2026-07-31 07:34:43 | INFO     | defense.trades | Epoch 4/30 summary | lr: 0.001000 | total: 1.7242 | ce: 1.5157 | kl: 0.0209 | clean train: 55.30% | clean test: 54.67% | robust proxy: n/a | epoch time: 497.8s
+2026-07-31 07:34:43 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 07:34:43 | INFO     | defense.trades | Epoch 5/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 07:36:49 | INFO     | defense.trades |   batch 100/391 | total: 1.6871 | ce: 1.4676 | kl: 0.0220 | clean acc: 57.38%
+2026-07-31 07:38:54 | INFO     | defense.trades |   batch 200/391 | total: 1.6885 | ce: 1.4693 | kl: 0.0219 | clean acc: 57.46%
+2026-07-31 07:40:59 | INFO     | defense.trades |   batch 300/391 | total: 1.6889 | ce: 1.4695 | kl: 0.0219 | clean acc: 57.29%
+2026-07-31 07:42:52 | INFO     | defense.trades |   batch 391/391 | total: 1.6877 | ce: 1.4681 | kl: 0.0220 | clean acc: 57.38%
+2026-07-31 07:42:52 | INFO     | defense.trades | Epoch 5/30 — evaluating clean test accuracy...
+2026-07-31 07:42:56 | INFO     | defense.trades | Epoch 5/30 — evaluating robust proxy...
+2026-07-31 07:43:06 | INFO     | defense.trades | Robust proxy accuracy: 33.30% (10.7s)
+2026-07-31 07:43:07 | INFO     | defense.trades |   -> new best checkpoint saved (robust proxy 33.30%, clean 53.30%)
+2026-07-31 07:43:07 | INFO     | defense.trades | Epoch 5/30 summary | lr: 0.001000 | total: 1.6877 | ce: 1.4681 | kl: 0.0220 | clean train: 57.38% | clean test: 53.30% | robust proxy: 33.30% | epoch time: 503.5s
+2026-07-31 07:43:07 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 07:43:07 | INFO     | defense.trades | Epoch 6/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 07:45:12 | INFO     | defense.trades |   batch 100/391 | total: 1.6728 | ce: 1.4465 | kl: 0.0226 | clean acc: 59.02%
+2026-07-31 07:47:17 | INFO     | defense.trades |   batch 200/391 | total: 1.6677 | ce: 1.4408 | kl: 0.0227 | clean acc: 59.41%
+2026-07-31 07:49:22 | INFO     | defense.trades |   batch 300/391 | total: 1.6626 | ce: 1.4347 | kl: 0.0228 | clean acc: 59.69%
+2026-07-31 07:51:15 | INFO     | defense.trades |   batch 391/391 | total: 1.6596 | ce: 1.4315 | kl: 0.0228 | clean acc: 59.80%
+2026-07-31 07:51:15 | INFO     | defense.trades | Epoch 6/30 — evaluating clean test accuracy...
+2026-07-31 07:51:18 | INFO     | defense.trades | Epoch 6/30 summary | lr: 0.001000 | total: 1.6596 | ce: 1.4315 | kl: 0.0228 | clean train: 59.80% | clean test: 58.48% | robust proxy: n/a | epoch time: 491.5s
+2026-07-31 07:51:18 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 07:51:18 | INFO     | defense.trades | Epoch 7/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 07:53:24 | INFO     | defense.trades |   batch 100/391 | total: 1.6449 | ce: 1.4104 | kl: 0.0235 | clean acc: 60.64%
+2026-07-31 07:55:29 | INFO     | defense.trades |   batch 200/391 | total: 1.6374 | ce: 1.4018 | kl: 0.0236 | clean acc: 61.23%
+2026-07-31 07:57:36 | INFO     | defense.trades |   batch 300/391 | total: 1.6378 | ce: 1.4025 | kl: 0.0235 | clean acc: 61.26%
+2026-07-31 07:59:30 | INFO     | defense.trades |   batch 391/391 | total: 1.6333 | ce: 1.3979 | kl: 0.0235 | clean acc: 61.59%
+2026-07-31 07:59:30 | INFO     | defense.trades | Epoch 7/30 — evaluating clean test accuracy...
+2026-07-31 07:59:33 | INFO     | defense.trades | Epoch 7/30 summary | lr: 0.001000 | total: 1.6333 | ce: 1.3979 | kl: 0.0235 | clean train: 61.59% | clean test: 59.97% | robust proxy: n/a | epoch time: 495.2s
+2026-07-31 07:59:33 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 07:59:33 | INFO     | defense.trades | Epoch 8/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:01:40 | INFO     | defense.trades |   batch 100/391 | total: 1.6035 | ce: 1.3619 | kl: 0.0242 | clean acc: 63.09%
+2026-07-31 08:03:46 | INFO     | defense.trades |   batch 200/391 | total: 1.6074 | ce: 1.3670 | kl: 0.0240 | clean acc: 62.80%
+2026-07-31 08:05:51 | INFO     | defense.trades |   batch 300/391 | total: 1.6067 | ce: 1.3665 | kl: 0.0240 | clean acc: 62.98%
+2026-07-31 08:07:44 | INFO     | defense.trades |   batch 391/391 | total: 1.6064 | ce: 1.3654 | kl: 0.0241 | clean acc: 62.98%
+2026-07-31 08:07:44 | INFO     | defense.trades | Epoch 8/30 — evaluating clean test accuracy...
+2026-07-31 08:07:48 | INFO     | defense.trades | Epoch 8/30 summary | lr: 0.001000 | total: 1.6064 | ce: 1.3654 | kl: 0.0241 | clean train: 62.98% | clean test: 59.66% | robust proxy: n/a | epoch time: 494.2s
+2026-07-31 08:07:48 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 08:07:48 | INFO     | defense.trades | Epoch 9/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:09:53 | INFO     | defense.trades |   batch 100/391 | total: 1.5923 | ce: 1.3452 | kl: 0.0247 | clean acc: 64.24%
+2026-07-31 08:11:58 | INFO     | defense.trades |   batch 200/391 | total: 1.5926 | ce: 1.3462 | kl: 0.0246 | clean acc: 64.20%
+2026-07-31 08:14:03 | INFO     | defense.trades |   batch 300/391 | total: 1.5879 | ce: 1.3415 | kl: 0.0246 | clean acc: 64.37%
+2026-07-31 08:15:57 | INFO     | defense.trades |   batch 391/391 | total: 1.5850 | ce: 1.3394 | kl: 0.0246 | clean acc: 64.33%
+2026-07-31 08:15:57 | INFO     | defense.trades | Epoch 9/30 — evaluating clean test accuracy...
+2026-07-31 08:16:00 | INFO     | defense.trades | Epoch 9/30 summary | lr: 0.001000 | total: 1.5850 | ce: 1.3394 | kl: 0.0246 | clean train: 64.33% | clean test: 62.32% | robust proxy: n/a | epoch time: 492.8s
+2026-07-31 08:16:00 | INFO     | defense.trades | Next epoch learning rate: 0.001000
+2026-07-31 08:16:00 | INFO     | defense.trades | Epoch 10/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:18:06 | INFO     | defense.trades |   batch 100/391 | total: 1.5682 | ce: 1.3181 | kl: 0.0250 | clean acc: 65.61%
+2026-07-31 08:20:12 | INFO     | defense.trades |   batch 200/391 | total: 1.5715 | ce: 1.3203 | kl: 0.0251 | clean acc: 65.41%
+2026-07-31 08:22:18 | INFO     | defense.trades |   batch 300/391 | total: 1.5690 | ce: 1.3186 | kl: 0.0250 | clean acc: 65.42%
+2026-07-31 08:24:12 | INFO     | defense.trades |   batch 391/391 | total: 1.5681 | ce: 1.3183 | kl: 0.0250 | clean acc: 65.34%
+2026-07-31 08:24:12 | INFO     | defense.trades | Epoch 10/30 — evaluating clean test accuracy...
+2026-07-31 08:24:16 | INFO     | defense.trades | Epoch 10/30 — evaluating robust proxy...
+2026-07-31 08:24:27 | INFO     | defense.trades | Robust proxy accuracy: 39.70% (10.8s)
+2026-07-31 08:24:27 | INFO     | defense.trades |   -> new best checkpoint saved (robust proxy 39.70%, clean 64.29%)
+2026-07-31 08:24:27 | INFO     | defense.trades | Epoch 10/30 summary | lr: 0.001000 | total: 1.5681 | ce: 1.3183 | kl: 0.0250 | clean train: 65.34% | clean test: 64.29% | robust proxy: 39.70% | epoch time: 506.3s
+2026-07-31 08:24:27 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 08:24:27 | INFO     | defense.trades | Epoch 11/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:26:33 | INFO     | defense.trades |   batch 100/391 | total: 1.4824 | ce: 1.2284 | kl: 0.0254 | clean acc: 67.54%
+2026-07-31 08:28:38 | INFO     | defense.trades |   batch 200/391 | total: 1.4782 | ce: 1.2207 | kl: 0.0257 | clean acc: 67.79%
+2026-07-31 08:30:45 | INFO     | defense.trades |   batch 300/391 | total: 1.4695 | ce: 1.2107 | kl: 0.0259 | clean acc: 68.15%
+2026-07-31 08:32:40 | INFO     | defense.trades |   batch 391/391 | total: 1.4645 | ce: 1.2042 | kl: 0.0260 | clean acc: 68.40%
+2026-07-31 08:32:40 | INFO     | defense.trades | Epoch 11/30 — evaluating clean test accuracy...
+2026-07-31 08:32:43 | INFO     | defense.trades | Epoch 11/30 summary | lr: 0.000100 | total: 1.4645 | ce: 1.2042 | kl: 0.0260 | clean train: 68.40% | clean test: 69.08% | robust proxy: n/a | epoch time: 496.3s
+2026-07-31 08:32:43 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 08:32:43 | INFO     | defense.trades | Epoch 12/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:34:49 | INFO     | defense.trades |   batch 100/391 | total: 1.4376 | ce: 1.1666 | kl: 0.0271 | clean acc: 69.91%
+2026-07-31 08:36:56 | INFO     | defense.trades |   batch 200/391 | total: 1.4375 | ce: 1.1674 | kl: 0.0270 | clean acc: 69.96%
+2026-07-31 08:39:00 | INFO     | defense.trades |   batch 300/391 | total: 1.4329 | ce: 1.1615 | kl: 0.0271 | clean acc: 70.09%
+2026-07-31 08:40:54 | INFO     | defense.trades |   batch 391/391 | total: 1.4320 | ce: 1.1612 | kl: 0.0271 | clean acc: 70.01%
+2026-07-31 08:40:54 | INFO     | defense.trades | Epoch 12/30 — evaluating clean test accuracy...
+2026-07-31 08:40:57 | INFO     | defense.trades | Epoch 12/30 summary | lr: 0.000100 | total: 1.4320 | ce: 1.1612 | kl: 0.0271 | clean train: 70.01% | clean test: 69.82% | robust proxy: n/a | epoch time: 494.0s
+2026-07-31 08:40:57 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 08:40:57 | INFO     | defense.trades | Epoch 13/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:43:01 | INFO     | defense.trades |   batch 100/391 | total: 1.4241 | ce: 1.1490 | kl: 0.0275 | clean acc: 70.66%
+2026-07-31 08:45:06 | INFO     | defense.trades |   batch 200/391 | total: 1.4212 | ce: 1.1482 | kl: 0.0273 | clean acc: 70.45%
+2026-07-31 08:47:13 | INFO     | defense.trades |   batch 300/391 | total: 1.4224 | ce: 1.1479 | kl: 0.0275 | clean acc: 70.46%
+2026-07-31 08:49:06 | INFO     | defense.trades |   batch 391/391 | total: 1.4188 | ce: 1.1444 | kl: 0.0274 | clean acc: 70.68%
+2026-07-31 08:49:06 | INFO     | defense.trades | Epoch 13/30 — evaluating clean test accuracy...
+2026-07-31 08:49:09 | INFO     | defense.trades | Epoch 13/30 summary | lr: 0.000100 | total: 1.4188 | ce: 1.1444 | kl: 0.0274 | clean train: 70.68% | clean test: 70.64% | robust proxy: n/a | epoch time: 492.1s
+2026-07-31 08:49:09 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 08:49:09 | INFO     | defense.trades | Epoch 14/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:51:16 | INFO     | defense.trades |   batch 100/391 | total: 1.4049 | ce: 1.1221 | kl: 0.0283 | clean acc: 71.41%
+2026-07-31 08:53:24 | INFO     | defense.trades |   batch 200/391 | total: 1.4082 | ce: 1.1288 | kl: 0.0279 | clean acc: 71.23%
+2026-07-31 08:55:30 | INFO     | defense.trades |   batch 300/391 | total: 1.4089 | ce: 1.1299 | kl: 0.0279 | clean acc: 71.13%
+2026-07-31 08:57:24 | INFO     | defense.trades |   batch 391/391 | total: 1.4074 | ce: 1.1282 | kl: 0.0279 | clean acc: 71.22%
+2026-07-31 08:57:24 | INFO     | defense.trades | Epoch 14/30 — evaluating clean test accuracy...
+2026-07-31 08:57:28 | INFO     | defense.trades | Epoch 14/30 summary | lr: 0.000100 | total: 1.4074 | ce: 1.1282 | kl: 0.0279 | clean train: 71.22% | clean test: 69.95% | robust proxy: n/a | epoch time: 498.5s
+2026-07-31 08:57:28 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 08:57:28 | INFO     | defense.trades | Epoch 15/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 08:59:32 | INFO     | defense.trades |   batch 100/391 | total: 1.3967 | ce: 1.1170 | kl: 0.0280 | clean acc: 71.43%
+2026-07-31 09:01:38 | INFO     | defense.trades |   batch 200/391 | total: 1.4026 | ce: 1.1221 | kl: 0.0280 | clean acc: 71.31%
+2026-07-31 09:03:44 | INFO     | defense.trades |   batch 300/391 | total: 1.3988 | ce: 1.1186 | kl: 0.0280 | clean acc: 71.62%
+2026-07-31 09:05:37 | INFO     | defense.trades |   batch 391/391 | total: 1.3976 | ce: 1.1175 | kl: 0.0280 | clean acc: 71.68%
+2026-07-31 09:05:37 | INFO     | defense.trades | Epoch 15/30 — evaluating clean test accuracy...
+2026-07-31 09:05:41 | INFO     | defense.trades | Epoch 15/30 — evaluating robust proxy...
+2026-07-31 09:05:52 | INFO     | defense.trades | Robust proxy accuracy: 44.40% (10.8s)
+2026-07-31 09:05:52 | INFO     | defense.trades |   -> new best checkpoint saved (robust proxy 44.40%, clean 70.80%)
+2026-07-31 09:05:52 | INFO     | defense.trades | Epoch 15/30 summary | lr: 0.000100 | total: 1.3976 | ce: 1.1175 | kl: 0.0280 | clean train: 71.68% | clean test: 70.80% | robust proxy: 44.40% | epoch time: 504.3s
+2026-07-31 09:05:52 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 09:05:52 | INFO     | defense.trades | Epoch 16/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 09:07:58 | INFO     | defense.trades |   batch 100/391 | total: 1.3932 | ce: 1.1113 | kl: 0.0282 | clean acc: 72.18%
+2026-07-31 09:10:04 | INFO     | defense.trades |   batch 200/391 | total: 1.3960 | ce: 1.1133 | kl: 0.0283 | clean acc: 72.00%
+2026-07-31 09:12:09 | INFO     | defense.trades |   batch 300/391 | total: 1.3940 | ce: 1.1118 | kl: 0.0282 | clean acc: 72.14%
+2026-07-31 09:14:02 | INFO     | defense.trades |   batch 391/391 | total: 1.3910 | ce: 1.1081 | kl: 0.0283 | clean acc: 72.17%
+2026-07-31 09:14:02 | INFO     | defense.trades | Epoch 16/30 — evaluating clean test accuracy...
+2026-07-31 09:14:06 | INFO     | defense.trades | Epoch 16/30 summary | lr: 0.000100 | total: 1.3910 | ce: 1.1081 | kl: 0.0283 | clean train: 72.17% | clean test: 71.25% | robust proxy: n/a | epoch time: 493.7s
+2026-07-31 09:14:06 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 09:14:06 | INFO     | defense.trades | Epoch 17/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 09:16:11 | INFO     | defense.trades |   batch 100/391 | total: 1.3739 | ce: 1.0919 | kl: 0.0282 | clean acc: 72.87%
+2026-07-31 09:18:17 | INFO     | defense.trades |   batch 200/391 | total: 1.3836 | ce: 1.0983 | kl: 0.0285 | clean acc: 72.28%
+2026-07-31 09:20:22 | INFO     | defense.trades |   batch 300/391 | total: 1.3827 | ce: 1.0982 | kl: 0.0285 | clean acc: 72.33%
+2026-07-31 09:22:15 | INFO     | defense.trades |   batch 391/391 | total: 1.3812 | ce: 1.0970 | kl: 0.0284 | clean acc: 72.37%
+2026-07-31 09:22:15 | INFO     | defense.trades | Epoch 17/30 — evaluating clean test accuracy...
+2026-07-31 09:22:18 | INFO     | defense.trades | Epoch 17/30 summary | lr: 0.000100 | total: 1.3812 | ce: 1.0970 | kl: 0.0284 | clean train: 72.37% | clean test: 71.66% | robust proxy: n/a | epoch time: 492.7s
+2026-07-31 09:22:18 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 09:22:18 | INFO     | defense.trades | Epoch 18/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 09:24:24 | INFO     | defense.trades |   batch 100/391 | total: 1.3799 | ce: 1.0916 | kl: 0.0288 | clean acc: 72.82%
+2026-07-31 09:26:30 | INFO     | defense.trades |   batch 200/391 | total: 1.3749 | ce: 1.0870 | kl: 0.0288 | clean acc: 72.95%
+2026-07-31 09:28:35 | INFO     | defense.trades |   batch 300/391 | total: 1.3744 | ce: 1.0872 | kl: 0.0287 | clean acc: 72.72%
+2026-07-31 09:30:28 | INFO     | defense.trades |   batch 391/391 | total: 1.3757 | ce: 1.0876 | kl: 0.0288 | clean acc: 72.78%
+2026-07-31 09:30:28 | INFO     | defense.trades | Epoch 18/30 — evaluating clean test accuracy...
+2026-07-31 09:30:32 | INFO     | defense.trades | Epoch 18/30 summary | lr: 0.000100 | total: 1.3757 | ce: 1.0876 | kl: 0.0288 | clean train: 72.78% | clean test: 72.02% | robust proxy: n/a | epoch time: 493.3s
+2026-07-31 09:30:32 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 09:30:32 | INFO     | defense.trades | Epoch 19/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 09:32:37 | INFO     | defense.trades |   batch 100/391 | total: 1.3724 | ce: 1.0857 | kl: 0.0287 | clean acc: 72.57%
+2026-07-31 09:34:42 | INFO     | defense.trades |   batch 200/391 | total: 1.3642 | ce: 1.0752 | kl: 0.0289 | clean acc: 73.14%
+2026-07-31 09:36:47 | INFO     | defense.trades |   batch 300/391 | total: 1.3675 | ce: 1.0788 | kl: 0.0289 | clean acc: 73.24%
+2026-07-31 09:38:40 | INFO     | defense.trades |   batch 391/391 | total: 1.3678 | ce: 1.0789 | kl: 0.0289 | clean acc: 73.26%
+2026-07-31 09:38:40 | INFO     | defense.trades | Epoch 19/30 — evaluating clean test accuracy...
+2026-07-31 09:38:44 | INFO     | defense.trades | Epoch 19/30 summary | lr: 0.000100 | total: 1.3678 | ce: 1.0789 | kl: 0.0289 | clean train: 73.26% | clean test: 72.06% | robust proxy: n/a | epoch time: 492.0s
+2026-07-31 09:38:44 | INFO     | defense.trades | Next epoch learning rate: 0.000100
+2026-07-31 09:38:44 | INFO     | defense.trades | Epoch 20/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 09:40:48 | INFO     | defense.trades |   batch 100/391 | total: 1.3718 | ce: 1.0842 | kl: 0.0288 | clean acc: 72.95%
+2026-07-31 09:42:53 | INFO     | defense.trades |   batch 200/391 | total: 1.3623 | ce: 1.0724 | kl: 0.0290 | clean acc: 73.60%
+2026-07-31 09:44:59 | INFO     | defense.trades |   batch 300/391 | total: 1.3612 | ce: 1.0704 | kl: 0.0291 | clean acc: 73.83%
+2026-07-31 09:46:52 | INFO     | defense.trades |   batch 391/391 | total: 1.3605 | ce: 1.0697 | kl: 0.0291 | clean acc: 73.73%
+2026-07-31 09:46:52 | INFO     | defense.trades | Epoch 20/30 — evaluating clean test accuracy...
+2026-07-31 09:46:55 | INFO     | defense.trades | Epoch 20/30 — evaluating robust proxy...
+2026-07-31 09:47:06 | INFO     | defense.trades | Robust proxy accuracy: 46.70% (10.6s)
+2026-07-31 09:47:06 | INFO     | defense.trades |   -> new best checkpoint saved (robust proxy 46.70%, clean 72.31%)
+2026-07-31 09:47:06 | INFO     | defense.trades | Epoch 20/30 summary | lr: 0.000100 | total: 1.3605 | ce: 1.0697 | kl: 0.0291 | clean train: 73.73% | clean test: 72.31% | robust proxy: 46.70% | epoch time: 502.5s
+2026-07-31 09:47:06 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 09:47:06 | INFO     | defense.trades | Epoch 21/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 09:49:11 | INFO     | defense.trades |   batch 100/391 | total: 1.3366 | ce: 1.0472 | kl: 0.0289 | clean acc: 74.23%
+2026-07-31 09:51:17 | INFO     | defense.trades |   batch 200/391 | total: 1.3329 | ce: 1.0467 | kl: 0.0286 | clean acc: 74.30%
+2026-07-31 09:53:24 | INFO     | defense.trades |   batch 300/391 | total: 1.3357 | ce: 1.0455 | kl: 0.0290 | clean acc: 74.53%
+2026-07-31 09:55:19 | INFO     | defense.trades |   batch 391/391 | total: 1.3339 | ce: 1.0441 | kl: 0.0290 | clean acc: 74.45%
+2026-07-31 09:55:19 | INFO     | defense.trades | Epoch 21/30 — evaluating clean test accuracy...
+2026-07-31 09:55:22 | INFO     | defense.trades | Epoch 21/30 summary | lr: 0.000010 | total: 1.3339 | ce: 1.0441 | kl: 0.0290 | clean train: 74.45% | clean test: 73.02% | robust proxy: n/a | epoch time: 496.3s
+2026-07-31 09:55:22 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 09:55:22 | INFO     | defense.trades | Epoch 22/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 09:57:28 | INFO     | defense.trades |   batch 100/391 | total: 1.3257 | ce: 1.0333 | kl: 0.0292 | clean acc: 74.98%
+2026-07-31 09:59:34 | INFO     | defense.trades |   batch 200/391 | total: 1.3253 | ce: 1.0349 | kl: 0.0290 | clean acc: 74.69%
+2026-07-31 10:01:43 | INFO     | defense.trades |   batch 300/391 | total: 1.3248 | ce: 1.0337 | kl: 0.0291 | clean acc: 74.76%
+2026-07-31 10:03:42 | INFO     | defense.trades |   batch 391/391 | total: 1.3265 | ce: 1.0342 | kl: 0.0292 | clean acc: 74.69%
+2026-07-31 10:03:42 | INFO     | defense.trades | Epoch 22/30 — evaluating clean test accuracy...
+2026-07-31 10:03:46 | INFO     | defense.trades | Epoch 22/30 summary | lr: 0.000010 | total: 1.3265 | ce: 1.0342 | kl: 0.0292 | clean train: 74.69% | clean test: 73.45% | robust proxy: n/a | epoch time: 503.5s
+2026-07-31 10:03:46 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 10:03:46 | INFO     | defense.trades | Epoch 23/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 10:05:53 | INFO     | defense.trades |   batch 100/391 | total: 1.3125 | ce: 1.0207 | kl: 0.0292 | clean acc: 75.08%
+2026-07-31 10:08:01 | INFO     | defense.trades |   batch 200/391 | total: 1.3183 | ce: 1.0245 | kl: 0.0294 | clean acc: 75.04%
+2026-07-31 10:10:13 | INFO     | defense.trades |   batch 300/391 | total: 1.3202 | ce: 1.0249 | kl: 0.0295 | clean acc: 75.05%
+2026-07-31 10:12:12 | INFO     | defense.trades |   batch 391/391 | total: 1.3225 | ce: 1.0271 | kl: 0.0295 | clean acc: 74.92%
+2026-07-31 10:12:12 | INFO     | defense.trades | Epoch 23/30 — evaluating clean test accuracy...
+2026-07-31 10:12:15 | INFO     | defense.trades | Epoch 23/30 summary | lr: 0.000010 | total: 1.3225 | ce: 1.0271 | kl: 0.0295 | clean train: 74.92% | clean test: 73.42% | robust proxy: n/a | epoch time: 509.4s
+2026-07-31 10:12:15 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 10:12:15 | INFO     | defense.trades | Epoch 24/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 10:14:28 | INFO     | defense.trades |   batch 100/391 | total: 1.3297 | ce: 1.0326 | kl: 0.0297 | clean acc: 74.68%
+2026-07-31 10:16:40 | INFO     | defense.trades |   batch 200/391 | total: 1.3219 | ce: 1.0269 | kl: 0.0295 | clean acc: 74.87%
+2026-07-31 10:18:52 | INFO     | defense.trades |   batch 300/391 | total: 1.3196 | ce: 1.0242 | kl: 0.0295 | clean acc: 75.09%
+2026-07-31 10:20:50 | INFO     | defense.trades |   batch 391/391 | total: 1.3226 | ce: 1.0260 | kl: 0.0297 | clean acc: 74.99%
+2026-07-31 10:20:50 | INFO     | defense.trades | Epoch 24/30 — evaluating clean test accuracy...
+2026-07-31 10:20:54 | INFO     | defense.trades | Epoch 24/30 summary | lr: 0.000010 | total: 1.3226 | ce: 1.0260 | kl: 0.0297 | clean train: 74.99% | clean test: 73.33% | robust proxy: n/a | epoch time: 518.3s
+2026-07-31 10:20:54 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 10:20:54 | INFO     | defense.trades | Epoch 25/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 10:23:03 | INFO     | defense.trades |   batch 100/391 | total: 1.3293 | ce: 1.0319 | kl: 0.0297 | clean acc: 74.98%
+2026-07-31 10:25:11 | INFO     | defense.trades |   batch 200/391 | total: 1.3230 | ce: 1.0244 | kl: 0.0299 | clean acc: 75.41%
+2026-07-31 10:27:18 | INFO     | defense.trades |   batch 300/391 | total: 1.3284 | ce: 1.0281 | kl: 0.0300 | clean acc: 75.07%
+2026-07-31 10:29:16 | INFO     | defense.trades |   batch 391/391 | total: 1.3257 | ce: 1.0263 | kl: 0.0299 | clean acc: 75.13%
+2026-07-31 10:29:16 | INFO     | defense.trades | Epoch 25/30 — evaluating clean test accuracy...
+2026-07-31 10:29:20 | INFO     | defense.trades | Epoch 25/30 — evaluating robust proxy...
+2026-07-31 10:29:31 | INFO     | defense.trades | Robust proxy accuracy: 47.20% (11.1s)
+2026-07-31 10:29:31 | INFO     | defense.trades |   -> new best checkpoint saved (robust proxy 47.20%, clean 73.30%)
+2026-07-31 10:29:31 | INFO     | defense.trades | Epoch 25/30 summary | lr: 0.000010 | total: 1.3257 | ce: 1.0263 | kl: 0.0299 | clean train: 75.13% | clean test: 73.30% | robust proxy: 47.20% | epoch time: 517.6s
+2026-07-31 10:29:31 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 10:29:31 | INFO     | defense.trades | Epoch 26/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 10:31:43 | INFO     | defense.trades |   batch 100/391 | total: 1.3114 | ce: 1.0190 | kl: 0.0292 | clean acc: 75.35%
+2026-07-31 10:33:52 | INFO     | defense.trades |   batch 200/391 | total: 1.3165 | ce: 1.0216 | kl: 0.0295 | clean acc: 75.15%
+2026-07-31 10:36:00 | INFO     | defense.trades |   batch 300/391 | total: 1.3184 | ce: 1.0229 | kl: 0.0296 | clean acc: 75.04%
+2026-07-31 10:37:57 | INFO     | defense.trades |   batch 391/391 | total: 1.3220 | ce: 1.0247 | kl: 0.0297 | clean acc: 75.00%
+2026-07-31 10:37:57 | INFO     | defense.trades | Epoch 26/30 — evaluating clean test accuracy...
+2026-07-31 10:38:00 | INFO     | defense.trades | Epoch 26/30 summary | lr: 0.000010 | total: 1.3220 | ce: 1.0247 | kl: 0.0297 | clean train: 75.00% | clean test: 73.56% | robust proxy: n/a | epoch time: 508.8s
+2026-07-31 10:38:00 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 10:38:00 | INFO     | defense.trades | Epoch 27/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 10:40:09 | INFO     | defense.trades |   batch 100/391 | total: 1.3165 | ce: 1.0217 | kl: 0.0295 | clean acc: 74.96%
+2026-07-31 10:42:18 | INFO     | defense.trades |   batch 200/391 | total: 1.3153 | ce: 1.0198 | kl: 0.0296 | clean acc: 75.12%
+2026-07-31 10:44:24 | INFO     | defense.trades |   batch 300/391 | total: 1.3131 | ce: 1.0176 | kl: 0.0295 | clean acc: 75.19%
+2026-07-31 10:46:18 | INFO     | defense.trades |   batch 391/391 | total: 1.3173 | ce: 1.0196 | kl: 0.0298 | clean acc: 75.22%
+2026-07-31 10:46:18 | INFO     | defense.trades | Epoch 27/30 — evaluating clean test accuracy...
+2026-07-31 10:46:21 | INFO     | defense.trades | Epoch 27/30 summary | lr: 0.000010 | total: 1.3173 | ce: 1.0196 | kl: 0.0298 | clean train: 75.22% | clean test: 73.37% | robust proxy: n/a | epoch time: 501.3s
+2026-07-31 10:46:21 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 10:46:21 | INFO     | defense.trades | Epoch 28/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 10:48:29 | INFO     | defense.trades |   batch 100/391 | total: 1.3213 | ce: 1.0243 | kl: 0.0297 | clean acc: 75.17%
+2026-07-31 10:50:38 | INFO     | defense.trades |   batch 200/391 | total: 1.3220 | ce: 1.0239 | kl: 0.0298 | clean acc: 75.02%
+2026-07-31 10:52:43 | INFO     | defense.trades |   batch 300/391 | total: 1.3204 | ce: 1.0225 | kl: 0.0298 | clean acc: 75.07%
+2026-07-31 10:54:37 | INFO     | defense.trades |   batch 391/391 | total: 1.3176 | ce: 1.0203 | kl: 0.0297 | clean acc: 75.29%
+2026-07-31 10:54:37 | INFO     | defense.trades | Epoch 28/30 — evaluating clean test accuracy...
+2026-07-31 10:54:40 | INFO     | defense.trades | Epoch 28/30 summary | lr: 0.000010 | total: 1.3176 | ce: 1.0203 | kl: 0.0297 | clean train: 75.29% | clean test: 73.46% | robust proxy: n/a | epoch time: 498.7s
+2026-07-31 10:54:40 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 10:54:40 | INFO     | defense.trades | Epoch 29/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 10:56:45 | INFO     | defense.trades |   batch 100/391 | total: 1.3173 | ce: 1.0142 | kl: 0.0303 | clean acc: 75.34%
+2026-07-31 10:58:50 | INFO     | defense.trades |   batch 200/391 | total: 1.3214 | ce: 1.0191 | kl: 0.0302 | clean acc: 75.10%
+2026-07-31 11:00:55 | INFO     | defense.trades |   batch 300/391 | total: 1.3182 | ce: 1.0170 | kl: 0.0301 | clean acc: 75.34%
+2026-07-31 11:03:18 | INFO     | defense.trades |   batch 391/391 | total: 1.3171 | ce: 1.0157 | kl: 0.0301 | clean acc: 75.41%
+2026-07-31 11:03:18 | INFO     | defense.trades | Epoch 29/30 — evaluating clean test accuracy...
+2026-07-31 11:03:22 | INFO     | defense.trades | Epoch 29/30 summary | lr: 0.000010 | total: 1.3171 | ce: 1.0157 | kl: 0.0301 | clean train: 75.41% | clean test: 73.65% | robust proxy: n/a | epoch time: 522.0s
+2026-07-31 11:03:22 | INFO     | defense.trades | Next epoch learning rate: 0.000010
+2026-07-31 11:03:22 | INFO     | defense.trades | Epoch 30/30 — TRADES training (391 batches, beta=10.0)...
+2026-07-31 11:05:59 | INFO     | defense.trades |   batch 100/391 | total: 1.3115 | ce: 1.0147 | kl: 0.0297 | clean acc: 75.35%
+2026-07-31 11:08:35 | INFO     | defense.trades |   batch 200/391 | total: 1.3083 | ce: 1.0093 | kl: 0.0299 | clean acc: 75.74%
+2026-07-31 11:11:11 | INFO     | defense.trades |   batch 300/391 | total: 1.3119 | ce: 1.0122 | kl: 0.0300 | clean acc: 75.55%
+2026-07-31 11:13:10 | INFO     | defense.trades |   batch 391/391 | total: 1.3137 | ce: 1.0134 | kl: 0.0300 | clean acc: 75.53%
+2026-07-31 11:13:10 | INFO     | defense.trades | Epoch 30/30 — evaluating clean test accuracy...
+2026-07-31 11:13:14 | INFO     | defense.trades | Epoch 30/30 — evaluating robust proxy...
+2026-07-31 11:13:25 | INFO     | defense.trades | Robust proxy accuracy: 46.90% (11.0s)
+2026-07-31 11:13:25 | INFO     | defense.trades | Epoch 30/30 summary | lr: 0.000010 | total: 1.3137 | ce: 1.0134 | kl: 0.0300 | clean train: 75.53% | clean test: 73.52% | robust proxy: 46.90% | epoch time: 602.5s
+2026-07-31 11:13:25 | INFO     | defense.trades | Next epoch learning rate: 0.000001
+2026-07-31 11:13:25 | INFO     | defense.trades | Final epoch checkpoint saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_trades_beta10.0_last.pth
+2026-07-31 11:13:25 | INFO     | defense.trades | TRADES training finished in 15103.2s. Best robust proxy: 47.20% at epoch 25
+2026-07-31 11:13:25 | INFO     | defend | Training summary saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/experiments/runs/trades_beta10.0_25.json

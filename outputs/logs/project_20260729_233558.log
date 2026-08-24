@@ -1,0 +1,272 @@
+2026-07-29 23:35:58 | INFO     | utils.seed | Random seed set to 42
+2026-07-29 23:35:58 | INFO     | utils.device | Using device: mps
+2026-07-29 23:35:58 | INFO     | defend | Device: mps
+2026-07-29 23:35:58 | INFO     | defend | Defense method: adversarial_training
+2026-07-29 23:35:58 | INFO     | defend | Best checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_at.pth
+2026-07-29 23:35:58 | INFO     | defend | Last checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_at_last.pth
+2026-07-29 23:35:58 | INFO     | defend | Init checkpoint: None
+2026-07-29 23:35:58 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-29 23:35:59 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-29 23:35:59 | INFO     | defend | Training from scratch (no init checkpoint).
+2026-07-29 23:36:00 | INFO     | defense.adversarial_training | Starting PGD adversarial training on mps
+2026-07-29 23:36:00 | INFO     | defense.adversarial_training | Robust proxy subset: 1000 fixed test samples (seed=42)
+2026-07-29 23:36:00 | INFO     | defense.adversarial_training | Epoch 1/30 — adversarial training (391 batches)...
+2026-07-29 23:38:31 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 2.1433 | adv acc: 19.46%
+2026-07-29 23:41:04 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 2.1012 | adv acc: 21.27%
+2026-07-29 23:43:34 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 2.0664 | adv acc: 22.42%
+2026-07-29 23:45:48 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 2.0445 | adv acc: 23.09%
+2026-07-29 23:45:48 | INFO     | defense.adversarial_training | Epoch 1/30 — evaluating clean test accuracy...
+2026-07-29 23:45:51 | INFO     | defense.adversarial_training | Epoch 1/30 summary | lr: 0.001000 | adv loss: 2.0445 | adv acc: 23.09% | clean test: 43.10% | robust proxy: n/a | epoch time: 591.5s
+2026-07-29 23:45:51 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-29 23:45:51 | INFO     | defense.adversarial_training | Epoch 2/30 — adversarial training (391 batches)...
+2026-07-29 23:48:19 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.9399 | adv acc: 26.62%
+2026-07-29 23:50:47 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.9251 | adv acc: 27.11%
+2026-07-29 23:53:16 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.9096 | adv acc: 27.85%
+2026-07-29 23:55:30 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.8995 | adv acc: 28.22%
+2026-07-29 23:55:30 | INFO     | defense.adversarial_training | Epoch 2/30 — evaluating clean test accuracy...
+2026-07-29 23:55:33 | INFO     | defense.adversarial_training | Epoch 2/30 summary | lr: 0.001000 | adv loss: 1.8995 | adv acc: 28.22% | clean test: 49.01% | robust proxy: n/a | epoch time: 582.2s
+2026-07-29 23:55:33 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-29 23:55:33 | INFO     | defense.adversarial_training | Epoch 3/30 — adversarial training (391 batches)...
+2026-07-29 23:58:02 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.8503 | adv acc: 30.18%
+2026-07-30 00:00:31 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.8342 | adv acc: 30.56%
+2026-07-30 00:03:00 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.8258 | adv acc: 30.90%
+2026-07-30 00:05:14 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.8160 | adv acc: 31.39%
+2026-07-30 00:05:14 | INFO     | defense.adversarial_training | Epoch 3/30 — evaluating clean test accuracy...
+2026-07-30 00:05:17 | INFO     | defense.adversarial_training | Epoch 3/30 summary | lr: 0.001000 | adv loss: 1.8160 | adv acc: 31.39% | clean test: 50.12% | robust proxy: n/a | epoch time: 583.9s
+2026-07-30 00:05:17 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-30 00:05:17 | INFO     | defense.adversarial_training | Epoch 4/30 — adversarial training (391 batches)...
+2026-07-30 00:07:49 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.7619 | adv acc: 33.53%
+2026-07-30 00:10:18 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.7627 | adv acc: 33.29%
+2026-07-30 00:12:46 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.7555 | adv acc: 33.58%
+2026-07-30 00:15:01 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.7493 | adv acc: 33.76%
+2026-07-30 00:15:01 | INFO     | defense.adversarial_training | Epoch 4/30 — evaluating clean test accuracy...
+2026-07-30 00:15:04 | INFO     | defense.adversarial_training | Epoch 4/30 summary | lr: 0.001000 | adv loss: 1.7493 | adv acc: 33.76% | clean test: 55.94% | robust proxy: n/a | epoch time: 587.2s
+2026-07-30 00:15:04 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-30 00:15:04 | INFO     | defense.adversarial_training | Epoch 5/30 — adversarial training (391 batches)...
+2026-07-30 00:17:31 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.6979 | adv acc: 35.52%
+2026-07-30 00:19:56 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.7010 | adv acc: 35.59%
+2026-07-30 00:22:34 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.7010 | adv acc: 35.39%
+2026-07-30 00:25:10 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.6983 | adv acc: 35.47%
+2026-07-30 00:25:10 | INFO     | defense.adversarial_training | Epoch 5/30 — evaluating clean test accuracy...
+2026-07-30 00:25:14 | INFO     | defense.adversarial_training | Epoch 5/30 — evaluating robust proxy...
+2026-07-30 00:25:27 | INFO     | defense.adversarial_training | Robust proxy accuracy: 37.70% (12.8s)
+2026-07-30 00:25:27 | INFO     | defense.adversarial_training |   -> new best checkpoint saved (robust proxy 37.70%, clean 59.86%)
+2026-07-30 00:25:27 | INFO     | defense.adversarial_training | Epoch 5/30 summary | lr: 0.001000 | adv loss: 1.6983 | adv acc: 35.47% | clean test: 59.86% | robust proxy: 37.70% | epoch time: 622.3s
+2026-07-30 00:25:27 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-30 00:25:27 | INFO     | defense.adversarial_training | Epoch 6/30 — adversarial training (391 batches)...
+2026-07-30 00:28:18 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.6618 | adv acc: 36.71%
+2026-07-30 00:31:10 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.6637 | adv acc: 37.04%
+2026-07-30 00:34:02 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.6575 | adv acc: 37.33%
+2026-07-30 00:36:38 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.6547 | adv acc: 37.46%
+2026-07-30 00:36:38 | INFO     | defense.adversarial_training | Epoch 6/30 — evaluating clean test accuracy...
+2026-07-30 00:36:42 | INFO     | defense.adversarial_training | Epoch 6/30 summary | lr: 0.001000 | adv loss: 1.6547 | adv acc: 37.46% | clean test: 60.35% | robust proxy: n/a | epoch time: 675.2s
+2026-07-30 00:36:42 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-30 00:36:42 | INFO     | defense.adversarial_training | Epoch 7/30 — adversarial training (391 batches)...
+2026-07-30 00:39:34 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.6319 | adv acc: 38.40%
+2026-07-30 00:42:25 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.6262 | adv acc: 38.66%
+2026-07-30 00:45:17 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.6259 | adv acc: 38.59%
+2026-07-30 00:47:52 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.6209 | adv acc: 38.70%
+2026-07-30 00:47:52 | INFO     | defense.adversarial_training | Epoch 7/30 — evaluating clean test accuracy...
+2026-07-30 00:47:56 | INFO     | defense.adversarial_training | Epoch 7/30 summary | lr: 0.001000 | adv loss: 1.6209 | adv acc: 38.70% | clean test: 63.92% | robust proxy: n/a | epoch time: 674.4s
+2026-07-30 00:47:56 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-30 00:47:56 | INFO     | defense.adversarial_training | Epoch 8/30 — adversarial training (391 batches)...
+2026-07-30 00:50:48 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.5845 | adv acc: 40.19%
+2026-07-30 00:53:40 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.5850 | adv acc: 40.09%
+2026-07-30 00:56:31 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.5881 | adv acc: 39.94%
+2026-07-30 00:59:07 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.5848 | adv acc: 40.12%
+2026-07-30 00:59:07 | INFO     | defense.adversarial_training | Epoch 8/30 — evaluating clean test accuracy...
+2026-07-30 00:59:11 | INFO     | defense.adversarial_training | Epoch 8/30 summary | lr: 0.001000 | adv loss: 1.5848 | adv acc: 40.12% | clean test: 64.07% | robust proxy: n/a | epoch time: 674.4s
+2026-07-30 00:59:11 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-30 00:59:11 | INFO     | defense.adversarial_training | Epoch 9/30 — adversarial training (391 batches)...
+2026-07-30 01:02:02 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.5527 | adv acc: 42.09%
+2026-07-30 01:04:54 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.5559 | adv acc: 41.65%
+2026-07-30 01:07:46 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.5547 | adv acc: 41.75%
+2026-07-30 01:10:21 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.5547 | adv acc: 41.62%
+2026-07-30 01:10:21 | INFO     | defense.adversarial_training | Epoch 9/30 — evaluating clean test accuracy...
+2026-07-30 01:10:25 | INFO     | defense.adversarial_training | Epoch 9/30 summary | lr: 0.001000 | adv loss: 1.5547 | adv acc: 41.62% | clean test: 65.10% | robust proxy: n/a | epoch time: 674.2s
+2026-07-30 01:10:25 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.001000
+2026-07-30 01:10:25 | INFO     | defense.adversarial_training | Epoch 10/30 — adversarial training (391 batches)...
+2026-07-30 01:13:17 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.5315 | adv acc: 41.90%
+2026-07-30 01:16:08 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.5341 | adv acc: 42.09%
+2026-07-30 01:19:00 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.5347 | adv acc: 42.12%
+2026-07-30 01:21:35 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.5349 | adv acc: 42.24%
+2026-07-30 01:21:35 | INFO     | defense.adversarial_training | Epoch 10/30 — evaluating clean test accuracy...
+2026-07-30 01:21:39 | INFO     | defense.adversarial_training | Epoch 10/30 — evaluating robust proxy...
+2026-07-30 01:21:52 | INFO     | defense.adversarial_training | Robust proxy accuracy: 38.80% (12.4s)
+2026-07-30 01:21:52 | INFO     | defense.adversarial_training |   -> new best checkpoint saved (robust proxy 38.80%, clean 63.53%)
+2026-07-30 01:21:52 | INFO     | defense.adversarial_training | Epoch 10/30 summary | lr: 0.001000 | adv loss: 1.5349 | adv acc: 42.24% | clean test: 63.53% | robust proxy: 38.80% | epoch time: 686.7s
+2026-07-30 01:21:52 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 01:21:52 | INFO     | defense.adversarial_training | Epoch 11/30 — adversarial training (391 batches)...
+2026-07-30 01:24:43 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.4337 | adv acc: 46.83%
+2026-07-30 01:27:35 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.4249 | adv acc: 46.50%
+2026-07-30 01:30:27 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.4165 | adv acc: 46.71%
+2026-07-30 01:33:02 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.4113 | adv acc: 46.76%
+2026-07-30 01:33:02 | INFO     | defense.adversarial_training | Epoch 11/30 — evaluating clean test accuracy...
+2026-07-30 01:33:06 | INFO     | defense.adversarial_training | Epoch 11/30 summary | lr: 0.000100 | adv loss: 1.4113 | adv acc: 46.76% | clean test: 72.22% | robust proxy: n/a | epoch time: 674.4s
+2026-07-30 01:33:06 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 01:33:06 | INFO     | defense.adversarial_training | Epoch 12/30 — adversarial training (391 batches)...
+2026-07-30 01:35:58 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.3794 | adv acc: 47.49%
+2026-07-30 01:38:49 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.3813 | adv acc: 47.54%
+2026-07-30 01:41:41 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.3727 | adv acc: 47.93%
+2026-07-30 01:44:17 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.3721 | adv acc: 47.95%
+2026-07-30 01:44:17 | INFO     | defense.adversarial_training | Epoch 12/30 — evaluating clean test accuracy...
+2026-07-30 01:44:21 | INFO     | defense.adversarial_training | Epoch 12/30 summary | lr: 0.000100 | adv loss: 1.3721 | adv acc: 47.95% | clean test: 73.51% | robust proxy: n/a | epoch time: 674.7s
+2026-07-30 01:44:21 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 01:44:21 | INFO     | defense.adversarial_training | Epoch 13/30 — adversarial training (391 batches)...
+2026-07-30 01:47:12 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.3536 | adv acc: 48.51%
+2026-07-30 01:50:04 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.3551 | adv acc: 48.54%
+2026-07-30 01:52:56 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.3549 | adv acc: 48.55%
+2026-07-30 01:55:32 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.3518 | adv acc: 48.62%
+2026-07-30 01:55:32 | INFO     | defense.adversarial_training | Epoch 13/30 — evaluating clean test accuracy...
+2026-07-30 01:55:35 | INFO     | defense.adversarial_training | Epoch 13/30 summary | lr: 0.000100 | adv loss: 1.3518 | adv acc: 48.62% | clean test: 73.80% | robust proxy: n/a | epoch time: 674.6s
+2026-07-30 01:55:35 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 01:55:35 | INFO     | defense.adversarial_training | Epoch 14/30 — adversarial training (391 batches)...
+2026-07-30 01:58:27 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.3340 | adv acc: 49.48%
+2026-07-30 02:01:19 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.3389 | adv acc: 49.09%
+2026-07-30 02:04:10 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.3385 | adv acc: 49.13%
+2026-07-30 02:06:46 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.3365 | adv acc: 49.18%
+2026-07-30 02:06:46 | INFO     | defense.adversarial_training | Epoch 14/30 — evaluating clean test accuracy...
+2026-07-30 02:06:50 | INFO     | defense.adversarial_training | Epoch 14/30 summary | lr: 0.000100 | adv loss: 1.3365 | adv acc: 49.18% | clean test: 74.19% | robust proxy: n/a | epoch time: 674.1s
+2026-07-30 02:06:50 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 02:06:50 | INFO     | defense.adversarial_training | Epoch 15/30 — adversarial training (391 batches)...
+2026-07-30 02:09:41 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.3202 | adv acc: 49.41%
+2026-07-30 02:12:33 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.3274 | adv acc: 49.47%
+2026-07-30 02:15:25 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.3202 | adv acc: 49.74%
+2026-07-30 02:18:00 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.3204 | adv acc: 49.79%
+2026-07-30 02:18:00 | INFO     | defense.adversarial_training | Epoch 15/30 — evaluating clean test accuracy...
+2026-07-30 02:18:04 | INFO     | defense.adversarial_training | Epoch 15/30 — evaluating robust proxy...
+2026-07-30 02:18:17 | INFO     | defense.adversarial_training | Robust proxy accuracy: 46.40% (12.4s)
+2026-07-30 02:18:17 | INFO     | defense.adversarial_training |   -> new best checkpoint saved (robust proxy 46.40%, clean 74.46%)
+2026-07-30 02:18:17 | INFO     | defense.adversarial_training | Epoch 15/30 summary | lr: 0.000100 | adv loss: 1.3204 | adv acc: 49.79% | clean test: 74.46% | robust proxy: 46.40% | epoch time: 687.2s
+2026-07-30 02:18:17 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 02:18:17 | INFO     | defense.adversarial_training | Epoch 16/30 — adversarial training (391 batches)...
+2026-07-30 02:21:08 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.3085 | adv acc: 50.21%
+2026-07-30 02:24:00 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.3109 | adv acc: 50.05%
+2026-07-30 02:26:52 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.3100 | adv acc: 50.07%
+2026-07-30 02:29:27 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.3086 | adv acc: 50.03%
+2026-07-30 02:29:27 | INFO     | defense.adversarial_training | Epoch 16/30 — evaluating clean test accuracy...
+2026-07-30 02:29:31 | INFO     | defense.adversarial_training | Epoch 16/30 summary | lr: 0.000100 | adv loss: 1.3086 | adv acc: 50.03% | clean test: 74.83% | robust proxy: n/a | epoch time: 674.5s
+2026-07-30 02:29:31 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 02:29:31 | INFO     | defense.adversarial_training | Epoch 17/30 — adversarial training (391 batches)...
+2026-07-30 02:32:23 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2800 | adv acc: 51.16%
+2026-07-30 02:35:14 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2908 | adv acc: 50.78%
+2026-07-30 02:38:06 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2926 | adv acc: 50.65%
+2026-07-30 02:40:42 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2948 | adv acc: 50.64%
+2026-07-30 02:40:42 | INFO     | defense.adversarial_training | Epoch 17/30 — evaluating clean test accuracy...
+2026-07-30 02:40:45 | INFO     | defense.adversarial_training | Epoch 17/30 summary | lr: 0.000100 | adv loss: 1.2948 | adv acc: 50.64% | clean test: 75.12% | robust proxy: n/a | epoch time: 674.2s
+2026-07-30 02:40:45 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 02:40:45 | INFO     | defense.adversarial_training | Epoch 18/30 — adversarial training (391 batches)...
+2026-07-30 02:43:37 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2877 | adv acc: 50.63%
+2026-07-30 02:46:29 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2834 | adv acc: 50.69%
+2026-07-30 02:49:20 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2838 | adv acc: 50.93%
+2026-07-30 02:51:56 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2834 | adv acc: 50.90%
+2026-07-30 02:51:56 | INFO     | defense.adversarial_training | Epoch 18/30 — evaluating clean test accuracy...
+2026-07-30 02:52:00 | INFO     | defense.adversarial_training | Epoch 18/30 summary | lr: 0.000100 | adv loss: 1.2834 | adv acc: 50.90% | clean test: 75.93% | robust proxy: n/a | epoch time: 674.4s
+2026-07-30 02:52:00 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 02:52:00 | INFO     | defense.adversarial_training | Epoch 19/30 — adversarial training (391 batches)...
+2026-07-30 02:54:51 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2755 | adv acc: 51.27%
+2026-07-30 02:57:43 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2664 | adv acc: 51.52%
+2026-07-30 03:00:35 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2686 | adv acc: 51.54%
+2026-07-30 03:03:10 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2712 | adv acc: 51.48%
+2026-07-30 03:03:10 | INFO     | defense.adversarial_training | Epoch 19/30 — evaluating clean test accuracy...
+2026-07-30 03:03:14 | INFO     | defense.adversarial_training | Epoch 19/30 summary | lr: 0.000100 | adv loss: 1.2712 | adv acc: 51.48% | clean test: 75.50% | robust proxy: n/a | epoch time: 674.5s
+2026-07-30 03:03:14 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000100
+2026-07-30 03:03:14 | INFO     | defense.adversarial_training | Epoch 20/30 — adversarial training (391 batches)...
+2026-07-30 03:06:06 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2693 | adv acc: 51.12%
+2026-07-30 03:08:58 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2622 | adv acc: 51.73%
+2026-07-30 03:11:49 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2595 | adv acc: 51.76%
+2026-07-30 03:14:25 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2589 | adv acc: 51.84%
+2026-07-30 03:14:25 | INFO     | defense.adversarial_training | Epoch 20/30 — evaluating clean test accuracy...
+2026-07-30 03:14:29 | INFO     | defense.adversarial_training | Epoch 20/30 — evaluating robust proxy...
+2026-07-30 03:14:41 | INFO     | defense.adversarial_training | Robust proxy accuracy: 48.30% (12.4s)
+2026-07-30 03:14:41 | INFO     | defense.adversarial_training |   -> new best checkpoint saved (robust proxy 48.30%, clean 75.90%)
+2026-07-30 03:14:41 | INFO     | defense.adversarial_training | Epoch 20/30 summary | lr: 0.000100 | adv loss: 1.2589 | adv acc: 51.84% | clean test: 75.90% | robust proxy: 48.30% | epoch time: 686.9s
+2026-07-30 03:14:41 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 03:14:41 | INFO     | defense.adversarial_training | Epoch 21/30 — adversarial training (391 batches)...
+2026-07-30 03:17:33 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2281 | adv acc: 52.86%
+2026-07-30 03:20:25 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2262 | adv acc: 52.98%
+2026-07-30 03:23:16 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2286 | adv acc: 52.96%
+2026-07-30 03:25:52 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2260 | adv acc: 53.05%
+2026-07-30 03:25:52 | INFO     | defense.adversarial_training | Epoch 21/30 — evaluating clean test accuracy...
+2026-07-30 03:25:56 | INFO     | defense.adversarial_training | Epoch 21/30 summary | lr: 0.000010 | adv loss: 1.2260 | adv acc: 53.05% | clean test: 77.17% | robust proxy: n/a | epoch time: 674.6s
+2026-07-30 03:25:56 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 03:25:56 | INFO     | defense.adversarial_training | Epoch 22/30 — adversarial training (391 batches)...
+2026-07-30 03:28:48 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2134 | adv acc: 53.37%
+2026-07-30 03:31:39 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2150 | adv acc: 53.45%
+2026-07-30 03:34:31 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2142 | adv acc: 53.51%
+2026-07-30 03:37:06 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2150 | adv acc: 53.36%
+2026-07-30 03:37:07 | INFO     | defense.adversarial_training | Epoch 22/30 — evaluating clean test accuracy...
+2026-07-30 03:37:10 | INFO     | defense.adversarial_training | Epoch 22/30 summary | lr: 0.000010 | adv loss: 1.2150 | adv acc: 53.36% | clean test: 77.24% | robust proxy: n/a | epoch time: 674.6s
+2026-07-30 03:37:10 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 03:37:10 | INFO     | defense.adversarial_training | Epoch 23/30 — adversarial training (391 batches)...
+2026-07-30 03:40:02 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.1999 | adv acc: 53.98%
+2026-07-30 03:42:54 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2069 | adv acc: 53.48%
+2026-07-30 03:45:45 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2076 | adv acc: 53.51%
+2026-07-30 03:48:21 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2119 | adv acc: 53.34%
+2026-07-30 03:48:21 | INFO     | defense.adversarial_training | Epoch 23/30 — evaluating clean test accuracy...
+2026-07-30 03:48:25 | INFO     | defense.adversarial_training | Epoch 23/30 summary | lr: 0.000010 | adv loss: 1.2119 | adv acc: 53.34% | clean test: 77.46% | robust proxy: n/a | epoch time: 674.6s
+2026-07-30 03:48:25 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 03:48:25 | INFO     | defense.adversarial_training | Epoch 24/30 — adversarial training (391 batches)...
+2026-07-30 03:51:17 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2137 | adv acc: 53.26%
+2026-07-30 03:54:08 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2080 | adv acc: 53.92%
+2026-07-30 03:57:00 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2036 | adv acc: 53.85%
+2026-07-30 03:59:36 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2079 | adv acc: 53.69%
+2026-07-30 03:59:36 | INFO     | defense.adversarial_training | Epoch 24/30 — evaluating clean test accuracy...
+2026-07-30 03:59:40 | INFO     | defense.adversarial_training | Epoch 24/30 summary | lr: 0.000010 | adv loss: 1.2079 | adv acc: 53.69% | clean test: 77.49% | robust proxy: n/a | epoch time: 674.6s
+2026-07-30 03:59:40 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 03:59:40 | INFO     | defense.adversarial_training | Epoch 25/30 — adversarial training (391 batches)...
+2026-07-30 04:02:31 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2121 | adv acc: 53.30%
+2026-07-30 04:05:23 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2022 | adv acc: 53.58%
+2026-07-30 04:08:15 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2078 | adv acc: 53.46%
+2026-07-30 04:10:50 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2053 | adv acc: 53.62%
+2026-07-30 04:10:50 | INFO     | defense.adversarial_training | Epoch 25/30 — evaluating clean test accuracy...
+2026-07-30 04:10:54 | INFO     | defense.adversarial_training | Epoch 25/30 — evaluating robust proxy...
+2026-07-30 04:11:06 | INFO     | defense.adversarial_training | Robust proxy accuracy: 48.70% (12.4s)
+2026-07-30 04:11:06 | INFO     | defense.adversarial_training |   -> new best checkpoint saved (robust proxy 48.70%, clean 77.59%)
+2026-07-30 04:11:06 | INFO     | defense.adversarial_training | Epoch 25/30 summary | lr: 0.000010 | adv loss: 1.2053 | adv acc: 53.62% | clean test: 77.59% | robust proxy: 48.70% | epoch time: 686.9s
+2026-07-30 04:11:06 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 04:11:06 | INFO     | defense.adversarial_training | Epoch 26/30 — adversarial training (391 batches)...
+2026-07-30 04:13:58 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.1968 | adv acc: 54.54%
+2026-07-30 04:16:50 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2000 | adv acc: 53.96%
+2026-07-30 04:19:42 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2017 | adv acc: 53.98%
+2026-07-30 04:22:17 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.2041 | adv acc: 53.76%
+2026-07-30 04:22:17 | INFO     | defense.adversarial_training | Epoch 26/30 — evaluating clean test accuracy...
+2026-07-30 04:22:21 | INFO     | defense.adversarial_training | Epoch 26/30 summary | lr: 0.000010 | adv loss: 1.2041 | adv acc: 53.76% | clean test: 77.50% | robust proxy: n/a | epoch time: 674.6s
+2026-07-30 04:22:21 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 04:22:21 | INFO     | defense.adversarial_training | Epoch 27/30 — adversarial training (391 batches)...
+2026-07-30 04:25:13 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2037 | adv acc: 53.56%
+2026-07-30 04:28:05 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.1984 | adv acc: 53.66%
+2026-07-30 04:30:56 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.1933 | adv acc: 53.95%
+2026-07-30 04:33:32 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.1994 | adv acc: 53.68%
+2026-07-30 04:33:32 | INFO     | defense.adversarial_training | Epoch 27/30 — evaluating clean test accuracy...
+2026-07-30 04:33:36 | INFO     | defense.adversarial_training | Epoch 27/30 summary | lr: 0.000010 | adv loss: 1.1994 | adv acc: 53.68% | clean test: 77.79% | robust proxy: n/a | epoch time: 674.9s
+2026-07-30 04:33:36 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 04:33:36 | INFO     | defense.adversarial_training | Epoch 28/30 — adversarial training (391 batches)...
+2026-07-30 04:36:28 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.2059 | adv acc: 53.44%
+2026-07-30 04:39:20 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2085 | adv acc: 53.37%
+2026-07-30 04:42:12 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.2038 | adv acc: 53.63%
+2026-07-30 04:44:48 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.1986 | adv acc: 53.71%
+2026-07-30 04:44:48 | INFO     | defense.adversarial_training | Epoch 28/30 — evaluating clean test accuracy...
+2026-07-30 04:44:51 | INFO     | defense.adversarial_training | Epoch 28/30 summary | lr: 0.000010 | adv loss: 1.1986 | adv acc: 53.71% | clean test: 77.44% | robust proxy: n/a | epoch time: 675.5s
+2026-07-30 04:44:51 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 04:44:51 | INFO     | defense.adversarial_training | Epoch 29/30 — adversarial training (391 batches)...
+2026-07-30 04:47:43 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.1925 | adv acc: 53.92%
+2026-07-30 04:50:35 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.2002 | adv acc: 53.66%
+2026-07-30 04:53:27 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.1978 | adv acc: 53.80%
+2026-07-30 04:56:02 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.1958 | adv acc: 53.90%
+2026-07-30 04:56:02 | INFO     | defense.adversarial_training | Epoch 29/30 — evaluating clean test accuracy...
+2026-07-30 04:56:06 | INFO     | defense.adversarial_training | Epoch 29/30 summary | lr: 0.000010 | adv loss: 1.1958 | adv acc: 53.90% | clean test: 77.74% | robust proxy: n/a | epoch time: 674.8s
+2026-07-30 04:56:06 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000010
+2026-07-30 04:56:06 | INFO     | defense.adversarial_training | Epoch 30/30 — adversarial training (391 batches)...
+2026-07-30 04:58:58 | INFO     | defense.adversarial_training |   batch 100/391 | adv loss: 1.1859 | adv acc: 54.16%
+2026-07-30 05:01:50 | INFO     | defense.adversarial_training |   batch 200/391 | adv loss: 1.1844 | adv acc: 54.33%
+2026-07-30 05:04:41 | INFO     | defense.adversarial_training |   batch 300/391 | adv loss: 1.1901 | adv acc: 54.01%
+2026-07-30 05:07:17 | INFO     | defense.adversarial_training |   batch 391/391 | adv loss: 1.1937 | adv acc: 53.97%
+2026-07-30 05:07:17 | INFO     | defense.adversarial_training | Epoch 30/30 — evaluating clean test accuracy...
+2026-07-30 05:07:21 | INFO     | defense.adversarial_training | Epoch 30/30 — evaluating robust proxy...
+2026-07-30 05:07:33 | INFO     | defense.adversarial_training | Robust proxy accuracy: 48.40% (12.5s)
+2026-07-30 05:07:33 | INFO     | defense.adversarial_training | Epoch 30/30 summary | lr: 0.000010 | adv loss: 1.1937 | adv acc: 53.97% | clean test: 77.90% | robust proxy: 48.40% | epoch time: 687.0s
+2026-07-30 05:07:33 | INFO     | defense.adversarial_training | Next epoch learning rate: 0.000001
+2026-07-30 05:07:33 | INFO     | defense.adversarial_training | Final epoch checkpoint saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_at_last.pth
+2026-07-30 05:07:33 | INFO     | defense.adversarial_training | Adversarial training finished in 19893.6s. Best robust proxy: 48.70% at epoch 25
+2026-07-30 05:07:33 | INFO     | defend | Training summary saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/experiments/runs/adversarial_training_25.json

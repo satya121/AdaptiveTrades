@@ -1,0 +1,5 @@
+2026-07-20 22:25:20 | INFO     | utils.seed | Random seed set to 42
+2026-07-20 22:25:20 | INFO     | utils.device | Using device: mps
+2026-07-20 22:25:20 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-20 22:25:20 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-20 22:25:20 | INFO     | save_adv_samples | Generating FGSM and PGD samples...

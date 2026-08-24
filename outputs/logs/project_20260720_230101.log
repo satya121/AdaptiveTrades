@@ -1,0 +1,15 @@
+2026-07-20 23:01:01 | INFO     | utils.seed | Random seed set to 42
+2026-07-20 23:01:01 | INFO     | utils.device | Using device: mps
+2026-07-20 23:01:01 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-20 23:01:02 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-20 23:01:02 | INFO     | detect | Loaded checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth
+2026-07-20 23:01:02 | INFO     | detection.detector | Fitting Mahalanobis detector on up to 5000 clean train samples...
+2026-07-20 23:01:04 | INFO     | detection.detector | Detector fitted on 5000 samples (512-D features).
+2026-07-20 23:01:04 | INFO     | detection.run_detection | Scoring clean test samples...
+2026-07-20 23:01:08 | INFO     | detection.run_detection | Detection threshold: 282.9467 (target FPR=5.0%)
+2026-07-20 23:01:08 | INFO     | detection.run_detection | Generating FGSM adversarial test samples for detection...
+2026-07-20 23:01:23 | INFO     | detection.run_detection | FGSM detection | TPR: 4.92% | FPR: 4.99% | AUC: 0.4807 | F1: 0.0895
+2026-07-20 23:01:23 | INFO     | detection.run_detection | Generating PGD adversarial test samples for detection...
+2026-07-20 23:03:06 | INFO     | detection.run_detection | PGD detection | TPR: 99.45% | FPR: 4.99% | AUC: 0.9987 | F1: 0.9729
+2026-07-20 23:03:06 | INFO     | detect | Detection results saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/results/detection_results.json
+2026-07-20 23:03:06 | INFO     | detect | Detection plot saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/graphs/detection_scores.png

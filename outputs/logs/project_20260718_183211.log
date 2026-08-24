@@ -1,0 +1,379 @@
+2026-07-18 18:32:11 | INFO     | utils.seed | Random seed set to 42
+2026-07-18 18:32:11 | INFO     | utils.device | Using device: mps
+2026-07-18 18:32:11 | INFO     | train | Device: mps
+2026-07-18 18:32:11 | INFO     | train | Batch size: 128
+2026-07-18 18:32:11 | INFO     | train | Epochs: 50 | LR: 0.001 | Weight decay: 0.0001
+2026-07-18 18:32:11 | INFO     | train | Checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth
+2026-07-18 18:32:11 | INFO     | train | Loading CIFAR-10...
+2026-07-18 18:32:11 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-18 18:32:12 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-18 18:32:12 | INFO     | train | Model: ResNet18 (10 classes)
+2026-07-18 18:32:12 | INFO     | models.trainer | Starting training on mps
+2026-07-18 18:32:12 | INFO     | models.trainer | Epoch 1/50 — training (391 batches)...
+2026-07-18 18:32:28 | INFO     | models.trainer |   batch 100/391 | loss: 1.6969 | acc: 37.10%
+2026-07-18 18:32:43 | INFO     | models.trainer |   batch 200/391 | loss: 1.5360 | acc: 43.41%
+2026-07-18 18:32:58 | INFO     | models.trainer |   batch 300/391 | loss: 1.4103 | acc: 48.33%
+2026-07-18 18:33:13 | INFO     | models.trainer |   batch 391/391 | loss: 1.3301 | acc: 51.51%
+2026-07-18 18:33:13 | INFO     | models.trainer | Epoch 1/50 — evaluating on test set...
+2026-07-18 18:33:16 | INFO     | models.trainer | Epoch 1/50 summary | train: loss 1.3301, acc 51.51% | test: loss 1.1542, acc 61.66%
+2026-07-18 18:33:16 | INFO     | models.trainer |   -> new best model saved (61.66%)
+2026-07-18 18:33:16 | INFO     | models.trainer | Epoch 2/50 — training (391 batches)...
+2026-07-18 18:33:31 | INFO     | models.trainer |   batch 100/391 | loss: 0.9660 | acc: 65.79%
+2026-07-18 18:33:46 | INFO     | models.trainer |   batch 200/391 | loss: 0.9227 | acc: 67.35%
+2026-07-18 18:34:01 | INFO     | models.trainer |   batch 300/391 | loss: 0.8991 | acc: 68.25%
+2026-07-18 18:34:15 | INFO     | models.trainer |   batch 391/391 | loss: 0.8728 | acc: 69.17%
+2026-07-18 18:34:15 | INFO     | models.trainer | Epoch 2/50 — evaluating on test set...
+2026-07-18 18:34:18 | INFO     | models.trainer | Epoch 2/50 summary | train: loss 0.8728, acc 69.17% | test: loss 0.9082, acc 69.80%
+2026-07-18 18:34:18 | INFO     | models.trainer |   -> new best model saved (69.80%)
+2026-07-18 18:34:18 | INFO     | models.trainer | Epoch 3/50 — training (391 batches)...
+2026-07-18 18:34:33 | INFO     | models.trainer |   batch 100/391 | loss: 0.7343 | acc: 73.59%
+2026-07-18 18:34:48 | INFO     | models.trainer |   batch 200/391 | loss: 0.7150 | acc: 74.50%
+2026-07-18 18:35:03 | INFO     | models.trainer |   batch 300/391 | loss: 0.7067 | acc: 75.03%
+2026-07-18 18:35:16 | INFO     | models.trainer |   batch 391/391 | loss: 0.6963 | acc: 75.49%
+2026-07-18 18:35:16 | INFO     | models.trainer | Epoch 3/50 — evaluating on test set...
+2026-07-18 18:35:20 | INFO     | models.trainer | Epoch 3/50 summary | train: loss 0.6963, acc 75.49% | test: loss 0.7466, acc 74.64%
+2026-07-18 18:35:20 | INFO     | models.trainer |   -> new best model saved (74.64%)
+2026-07-18 18:35:20 | INFO     | models.trainer | Epoch 4/50 — training (391 batches)...
+2026-07-18 18:35:35 | INFO     | models.trainer |   batch 100/391 | loss: 0.6162 | acc: 78.77%
+2026-07-18 18:35:50 | INFO     | models.trainer |   batch 200/391 | loss: 0.6186 | acc: 78.57%
+2026-07-18 18:36:05 | INFO     | models.trainer |   batch 300/391 | loss: 0.6102 | acc: 78.97%
+2026-07-18 18:36:19 | INFO     | models.trainer |   batch 391/391 | loss: 0.6039 | acc: 79.10%
+2026-07-18 18:36:19 | INFO     | models.trainer | Epoch 4/50 — evaluating on test set...
+2026-07-18 18:36:22 | INFO     | models.trainer | Epoch 4/50 summary | train: loss 0.6039, acc 79.10% | test: loss 0.6010, acc 79.72%
+2026-07-18 18:36:22 | INFO     | models.trainer |   -> new best model saved (79.72%)
+2026-07-18 18:36:22 | INFO     | models.trainer | Epoch 5/50 — training (391 batches)...
+2026-07-18 18:36:37 | INFO     | models.trainer |   batch 100/391 | loss: 0.5605 | acc: 80.98%
+2026-07-18 18:36:52 | INFO     | models.trainer |   batch 200/391 | loss: 0.5479 | acc: 81.29%
+2026-07-18 18:37:07 | INFO     | models.trainer |   batch 300/391 | loss: 0.5434 | acc: 81.46%
+2026-07-18 18:37:20 | INFO     | models.trainer |   batch 391/391 | loss: 0.5391 | acc: 81.65%
+2026-07-18 18:37:20 | INFO     | models.trainer | Epoch 5/50 — evaluating on test set...
+2026-07-18 18:37:24 | INFO     | models.trainer | Epoch 5/50 summary | train: loss 0.5391, acc 81.65% | test: loss 0.6197, acc 79.01%
+2026-07-18 18:37:24 | INFO     | models.trainer | Epoch 6/50 — training (391 batches)...
+2026-07-18 18:37:39 | INFO     | models.trainer |   batch 100/391 | loss: 0.4799 | acc: 83.37%
+2026-07-18 18:37:53 | INFO     | models.trainer |   batch 200/391 | loss: 0.4939 | acc: 82.91%
+2026-07-18 18:38:09 | INFO     | models.trainer |   batch 300/391 | loss: 0.4933 | acc: 82.91%
+2026-07-18 18:38:22 | INFO     | models.trainer |   batch 391/391 | loss: 0.4892 | acc: 83.05%
+2026-07-18 18:38:22 | INFO     | models.trainer | Epoch 6/50 — evaluating on test set...
+2026-07-18 18:38:26 | INFO     | models.trainer | Epoch 6/50 summary | train: loss 0.4892, acc 83.05% | test: loss 0.5308, acc 82.47%
+2026-07-18 18:38:26 | INFO     | models.trainer |   -> new best model saved (82.47%)
+2026-07-18 18:38:26 | INFO     | models.trainer | Epoch 7/50 — training (391 batches)...
+2026-07-18 18:38:41 | INFO     | models.trainer |   batch 100/391 | loss: 0.4493 | acc: 84.56%
+2026-07-18 18:38:56 | INFO     | models.trainer |   batch 200/391 | loss: 0.4575 | acc: 84.21%
+2026-07-18 18:39:11 | INFO     | models.trainer |   batch 300/391 | loss: 0.4534 | acc: 84.31%
+2026-07-18 18:39:24 | INFO     | models.trainer |   batch 391/391 | loss: 0.4510 | acc: 84.38%
+2026-07-18 18:39:24 | INFO     | models.trainer | Epoch 7/50 — evaluating on test set...
+2026-07-18 18:39:28 | INFO     | models.trainer | Epoch 7/50 summary | train: loss 0.4510, acc 84.38% | test: loss 0.5347, acc 81.57%
+2026-07-18 18:39:28 | INFO     | models.trainer | Epoch 8/50 — training (391 batches)...
+2026-07-18 18:39:43 | INFO     | models.trainer |   batch 100/391 | loss: 0.4190 | acc: 85.56%
+2026-07-18 18:39:58 | INFO     | models.trainer |   batch 200/391 | loss: 0.4217 | acc: 85.41%
+2026-07-18 18:40:13 | INFO     | models.trainer |   batch 300/391 | loss: 0.4189 | acc: 85.49%
+2026-07-18 18:40:26 | INFO     | models.trainer |   batch 391/391 | loss: 0.4226 | acc: 85.46%
+2026-07-18 18:40:26 | INFO     | models.trainer | Epoch 8/50 — evaluating on test set...
+2026-07-18 18:40:30 | INFO     | models.trainer | Epoch 8/50 summary | train: loss 0.4226, acc 85.46% | test: loss 0.4782, acc 83.81%
+2026-07-18 18:40:30 | INFO     | models.trainer |   -> new best model saved (83.81%)
+2026-07-18 18:40:30 | INFO     | models.trainer | Epoch 9/50 — training (391 batches)...
+2026-07-18 18:40:45 | INFO     | models.trainer |   batch 100/391 | loss: 0.3773 | acc: 87.17%
+2026-07-18 18:41:00 | INFO     | models.trainer |   batch 200/391 | loss: 0.3839 | acc: 86.96%
+2026-07-18 18:41:14 | INFO     | models.trainer |   batch 300/391 | loss: 0.3846 | acc: 86.90%
+2026-07-18 18:41:28 | INFO     | models.trainer |   batch 391/391 | loss: 0.3832 | acc: 86.95%
+2026-07-18 18:41:28 | INFO     | models.trainer | Epoch 9/50 — evaluating on test set...
+2026-07-18 18:41:31 | INFO     | models.trainer | Epoch 9/50 summary | train: loss 0.3832, acc 86.95% | test: loss 0.5153, acc 82.82%
+2026-07-18 18:41:31 | INFO     | models.trainer | Epoch 10/50 — training (391 batches)...
+2026-07-18 18:41:46 | INFO     | models.trainer |   batch 100/391 | loss: 0.3762 | acc: 87.17%
+2026-07-18 18:42:01 | INFO     | models.trainer |   batch 200/391 | loss: 0.3690 | acc: 87.48%
+2026-07-18 18:42:16 | INFO     | models.trainer |   batch 300/391 | loss: 0.3713 | acc: 87.39%
+2026-07-18 18:42:29 | INFO     | models.trainer |   batch 391/391 | loss: 0.3669 | acc: 87.57%
+2026-07-18 18:42:29 | INFO     | models.trainer | Epoch 10/50 — evaluating on test set...
+2026-07-18 18:42:33 | INFO     | models.trainer | Epoch 10/50 summary | train: loss 0.3669, acc 87.57% | test: loss 0.5190, acc 83.45%
+2026-07-18 18:42:33 | INFO     | models.trainer | Epoch 11/50 — training (391 batches)...
+2026-07-18 18:42:47 | INFO     | models.trainer |   batch 100/391 | loss: 0.3314 | acc: 88.79%
+2026-07-18 18:43:02 | INFO     | models.trainer |   batch 200/391 | loss: 0.3396 | acc: 88.46%
+2026-07-18 18:43:17 | INFO     | models.trainer |   batch 300/391 | loss: 0.3476 | acc: 88.15%
+2026-07-18 18:43:31 | INFO     | models.trainer |   batch 391/391 | loss: 0.3480 | acc: 88.07%
+2026-07-18 18:43:31 | INFO     | models.trainer | Epoch 11/50 — evaluating on test set...
+2026-07-18 18:43:34 | INFO     | models.trainer | Epoch 11/50 summary | train: loss 0.3480, acc 88.07% | test: loss 0.4469, acc 85.11%
+2026-07-18 18:43:34 | INFO     | models.trainer |   -> new best model saved (85.11%)
+2026-07-18 18:43:34 | INFO     | models.trainer | Epoch 12/50 — training (391 batches)...
+2026-07-18 18:43:49 | INFO     | models.trainer |   batch 100/391 | loss: 0.3168 | acc: 89.34%
+2026-07-18 18:44:04 | INFO     | models.trainer |   batch 200/391 | loss: 0.3234 | acc: 89.10%
+2026-07-18 18:44:19 | INFO     | models.trainer |   batch 300/391 | loss: 0.3271 | acc: 88.94%
+2026-07-18 18:44:32 | INFO     | models.trainer |   batch 391/391 | loss: 0.3261 | acc: 88.91%
+2026-07-18 18:44:32 | INFO     | models.trainer | Epoch 12/50 — evaluating on test set...
+2026-07-18 18:44:36 | INFO     | models.trainer | Epoch 12/50 summary | train: loss 0.3261, acc 88.91% | test: loss 0.4677, acc 84.39%
+2026-07-18 18:44:36 | INFO     | models.trainer | Epoch 13/50 — training (391 batches)...
+2026-07-18 18:44:51 | INFO     | models.trainer |   batch 100/391 | loss: 0.2892 | acc: 89.95%
+2026-07-18 18:45:05 | INFO     | models.trainer |   batch 200/391 | loss: 0.2981 | acc: 89.68%
+2026-07-18 18:45:20 | INFO     | models.trainer |   batch 300/391 | loss: 0.3027 | acc: 89.62%
+2026-07-18 18:45:34 | INFO     | models.trainer |   batch 391/391 | loss: 0.3077 | acc: 89.47%
+2026-07-18 18:45:34 | INFO     | models.trainer | Epoch 13/50 — evaluating on test set...
+2026-07-18 18:45:37 | INFO     | models.trainer | Epoch 13/50 summary | train: loss 0.3077, acc 89.47% | test: loss 0.4412, acc 85.41%
+2026-07-18 18:45:37 | INFO     | models.trainer |   -> new best model saved (85.41%)
+2026-07-18 18:45:37 | INFO     | models.trainer | Epoch 14/50 — training (391 batches)...
+2026-07-18 18:45:52 | INFO     | models.trainer |   batch 100/391 | loss: 0.2789 | acc: 90.28%
+2026-07-18 18:46:07 | INFO     | models.trainer |   batch 200/391 | loss: 0.2816 | acc: 90.29%
+2026-07-18 18:46:22 | INFO     | models.trainer |   batch 300/391 | loss: 0.2877 | acc: 90.09%
+2026-07-18 18:46:36 | INFO     | models.trainer |   batch 391/391 | loss: 0.2938 | acc: 89.88%
+2026-07-18 18:46:36 | INFO     | models.trainer | Epoch 14/50 — evaluating on test set...
+2026-07-18 18:46:39 | INFO     | models.trainer | Epoch 14/50 summary | train: loss 0.2938, acc 89.88% | test: loss 0.5256, acc 83.49%
+2026-07-18 18:46:39 | INFO     | models.trainer | Epoch 15/50 — training (391 batches)...
+2026-07-18 18:46:54 | INFO     | models.trainer |   batch 100/391 | loss: 0.2750 | acc: 90.59%
+2026-07-18 18:47:09 | INFO     | models.trainer |   batch 200/391 | loss: 0.2760 | acc: 90.41%
+2026-07-18 18:47:23 | INFO     | models.trainer |   batch 300/391 | loss: 0.2790 | acc: 90.40%
+2026-07-18 18:47:37 | INFO     | models.trainer |   batch 391/391 | loss: 0.2802 | acc: 90.42%
+2026-07-18 18:47:37 | INFO     | models.trainer | Epoch 15/50 — evaluating on test set...
+2026-07-18 18:47:40 | INFO     | models.trainer | Epoch 15/50 summary | train: loss 0.2802, acc 90.42% | test: loss 0.4478, acc 85.54%
+2026-07-18 18:47:40 | INFO     | models.trainer |   -> new best model saved (85.54%)
+2026-07-18 18:47:40 | INFO     | models.trainer | Epoch 16/50 — training (391 batches)...
+2026-07-18 18:47:55 | INFO     | models.trainer |   batch 100/391 | loss: 0.2592 | acc: 90.98%
+2026-07-18 18:48:10 | INFO     | models.trainer |   batch 200/391 | loss: 0.2618 | acc: 91.04%
+2026-07-18 18:48:25 | INFO     | models.trainer |   batch 300/391 | loss: 0.2664 | acc: 90.90%
+2026-07-18 18:48:39 | INFO     | models.trainer |   batch 391/391 | loss: 0.2663 | acc: 90.82%
+2026-07-18 18:48:39 | INFO     | models.trainer | Epoch 16/50 — evaluating on test set...
+2026-07-18 18:48:42 | INFO     | models.trainer | Epoch 16/50 summary | train: loss 0.2663, acc 90.82% | test: loss 0.4036, acc 87.18%
+2026-07-18 18:48:42 | INFO     | models.trainer |   -> new best model saved (87.18%)
+2026-07-18 18:48:42 | INFO     | models.trainer | Epoch 17/50 — training (391 batches)...
+2026-07-18 18:48:57 | INFO     | models.trainer |   batch 100/391 | loss: 0.2564 | acc: 91.08%
+2026-07-18 18:49:12 | INFO     | models.trainer |   batch 200/391 | loss: 0.2529 | acc: 91.29%
+2026-07-18 18:49:27 | INFO     | models.trainer |   batch 300/391 | loss: 0.2619 | acc: 91.00%
+2026-07-18 18:49:40 | INFO     | models.trainer |   batch 391/391 | loss: 0.2622 | acc: 91.04%
+2026-07-18 18:49:40 | INFO     | models.trainer | Epoch 17/50 — evaluating on test set...
+2026-07-18 18:49:44 | INFO     | models.trainer | Epoch 17/50 summary | train: loss 0.2622, acc 91.04% | test: loss 0.4242, acc 86.28%
+2026-07-18 18:49:44 | INFO     | models.trainer | Epoch 18/50 — training (391 batches)...
+2026-07-18 18:49:59 | INFO     | models.trainer |   batch 100/391 | loss: 0.2344 | acc: 92.10%
+2026-07-18 18:50:13 | INFO     | models.trainer |   batch 200/391 | loss: 0.2364 | acc: 91.91%
+2026-07-18 18:50:28 | INFO     | models.trainer |   batch 300/391 | loss: 0.2393 | acc: 91.86%
+2026-07-18 18:50:42 | INFO     | models.trainer |   batch 391/391 | loss: 0.2422 | acc: 91.79%
+2026-07-18 18:50:42 | INFO     | models.trainer | Epoch 18/50 — evaluating on test set...
+2026-07-18 18:50:45 | INFO     | models.trainer | Epoch 18/50 summary | train: loss 0.2422, acc 91.79% | test: loss 0.4953, acc 84.79%
+2026-07-18 18:50:45 | INFO     | models.trainer | Epoch 19/50 — training (391 batches)...
+2026-07-18 18:51:00 | INFO     | models.trainer |   batch 100/391 | loss: 0.2325 | acc: 91.98%
+2026-07-18 18:51:15 | INFO     | models.trainer |   batch 200/391 | loss: 0.2351 | acc: 91.87%
+2026-07-18 18:51:30 | INFO     | models.trainer |   batch 300/391 | loss: 0.2356 | acc: 91.85%
+2026-07-18 18:51:43 | INFO     | models.trainer |   batch 391/391 | loss: 0.2379 | acc: 91.74%
+2026-07-18 18:51:43 | INFO     | models.trainer | Epoch 19/50 — evaluating on test set...
+2026-07-18 18:51:47 | INFO     | models.trainer | Epoch 19/50 summary | train: loss 0.2379, acc 91.74% | test: loss 0.3319, acc 89.50%
+2026-07-18 18:51:47 | INFO     | models.trainer |   -> new best model saved (89.50%)
+2026-07-18 18:51:47 | INFO     | models.trainer | Epoch 20/50 — training (391 batches)...
+2026-07-18 18:52:02 | INFO     | models.trainer |   batch 100/391 | loss: 0.2165 | acc: 92.54%
+2026-07-18 18:52:16 | INFO     | models.trainer |   batch 200/391 | loss: 0.2202 | acc: 92.30%
+2026-07-18 18:52:31 | INFO     | models.trainer |   batch 300/391 | loss: 0.2254 | acc: 92.21%
+2026-07-18 18:52:45 | INFO     | models.trainer |   batch 391/391 | loss: 0.2289 | acc: 92.11%
+2026-07-18 18:52:45 | INFO     | models.trainer | Epoch 20/50 — evaluating on test set...
+2026-07-18 18:52:48 | INFO     | models.trainer | Epoch 20/50 summary | train: loss 0.2289, acc 92.11% | test: loss 0.4343, acc 86.95%
+2026-07-18 18:52:48 | INFO     | models.trainer | Epoch 21/50 — training (391 batches)...
+2026-07-18 18:53:03 | INFO     | models.trainer |   batch 100/391 | loss: 0.2029 | acc: 92.89%
+2026-07-18 18:53:18 | INFO     | models.trainer |   batch 200/391 | loss: 0.2075 | acc: 92.75%
+2026-07-18 18:53:33 | INFO     | models.trainer |   batch 300/391 | loss: 0.2156 | acc: 92.46%
+2026-07-18 18:53:46 | INFO     | models.trainer |   batch 391/391 | loss: 0.2175 | acc: 92.37%
+2026-07-18 18:53:46 | INFO     | models.trainer | Epoch 21/50 — evaluating on test set...
+2026-07-18 18:53:49 | INFO     | models.trainer | Epoch 21/50 summary | train: loss 0.2175, acc 92.37% | test: loss 0.3514, acc 89.42%
+2026-07-18 18:53:49 | INFO     | models.trainer | Epoch 22/50 — training (391 batches)...
+2026-07-18 18:54:04 | INFO     | models.trainer |   batch 100/391 | loss: 0.1919 | acc: 93.38%
+2026-07-18 18:54:19 | INFO     | models.trainer |   batch 200/391 | loss: 0.2014 | acc: 93.07%
+2026-07-18 18:54:34 | INFO     | models.trainer |   batch 300/391 | loss: 0.2052 | acc: 92.99%
+2026-07-18 18:54:48 | INFO     | models.trainer |   batch 391/391 | loss: 0.2062 | acc: 92.96%
+2026-07-18 18:54:48 | INFO     | models.trainer | Epoch 22/50 — evaluating on test set...
+2026-07-18 18:54:51 | INFO     | models.trainer | Epoch 22/50 summary | train: loss 0.2062, acc 92.96% | test: loss 0.3956, acc 88.22%
+2026-07-18 18:54:51 | INFO     | models.trainer | Epoch 23/50 — training (391 batches)...
+2026-07-18 18:55:06 | INFO     | models.trainer |   batch 100/391 | loss: 0.2044 | acc: 92.88%
+2026-07-18 18:55:21 | INFO     | models.trainer |   batch 200/391 | loss: 0.2025 | acc: 92.99%
+2026-07-18 18:55:36 | INFO     | models.trainer |   batch 300/391 | loss: 0.2046 | acc: 92.88%
+2026-07-18 18:55:49 | INFO     | models.trainer |   batch 391/391 | loss: 0.2063 | acc: 92.85%
+2026-07-18 18:55:49 | INFO     | models.trainer | Epoch 23/50 — evaluating on test set...
+2026-07-18 18:55:52 | INFO     | models.trainer | Epoch 23/50 summary | train: loss 0.2063, acc 92.85% | test: loss 0.3514, acc 89.27%
+2026-07-18 18:55:52 | INFO     | models.trainer | Epoch 24/50 — training (391 batches)...
+2026-07-18 18:56:07 | INFO     | models.trainer |   batch 100/391 | loss: 0.1931 | acc: 93.27%
+2026-07-18 18:56:22 | INFO     | models.trainer |   batch 200/391 | loss: 0.1916 | acc: 93.32%
+2026-07-18 18:56:37 | INFO     | models.trainer |   batch 300/391 | loss: 0.1969 | acc: 93.16%
+2026-07-18 18:56:50 | INFO     | models.trainer |   batch 391/391 | loss: 0.1995 | acc: 93.08%
+2026-07-18 18:56:50 | INFO     | models.trainer | Epoch 24/50 — evaluating on test set...
+2026-07-18 18:56:54 | INFO     | models.trainer | Epoch 24/50 summary | train: loss 0.1995, acc 93.08% | test: loss 0.3871, acc 88.60%
+2026-07-18 18:56:54 | INFO     | models.trainer | Epoch 25/50 — training (391 batches)...
+2026-07-18 18:57:09 | INFO     | models.trainer |   batch 100/391 | loss: 0.1817 | acc: 93.71%
+2026-07-18 18:57:23 | INFO     | models.trainer |   batch 200/391 | loss: 0.1813 | acc: 93.78%
+2026-07-18 18:57:38 | INFO     | models.trainer |   batch 300/391 | loss: 0.1840 | acc: 93.71%
+2026-07-18 18:57:52 | INFO     | models.trainer |   batch 391/391 | loss: 0.1912 | acc: 93.45%
+2026-07-18 18:57:52 | INFO     | models.trainer | Epoch 25/50 — evaluating on test set...
+2026-07-18 18:57:55 | INFO     | models.trainer | Epoch 25/50 summary | train: loss 0.1912, acc 93.45% | test: loss 0.3827, acc 88.39%
+2026-07-18 18:57:55 | INFO     | models.trainer | Epoch 26/50 — training (391 batches)...
+2026-07-18 18:58:10 | INFO     | models.trainer |   batch 100/391 | loss: 0.1844 | acc: 93.62%
+2026-07-18 18:58:25 | INFO     | models.trainer |   batch 200/391 | loss: 0.1820 | acc: 93.65%
+2026-07-18 18:58:41 | INFO     | models.trainer |   batch 300/391 | loss: 0.1858 | acc: 93.56%
+2026-07-18 18:58:55 | INFO     | models.trainer |   batch 391/391 | loss: 0.1881 | acc: 93.50%
+2026-07-18 18:58:55 | INFO     | models.trainer | Epoch 26/50 — evaluating on test set...
+2026-07-18 18:58:59 | INFO     | models.trainer | Epoch 26/50 summary | train: loss 0.1881, acc 93.50% | test: loss 0.3528, acc 89.25%
+2026-07-18 18:58:59 | INFO     | models.trainer | Epoch 27/50 — training (391 batches)...
+2026-07-18 18:59:15 | INFO     | models.trainer |   batch 100/391 | loss: 0.1694 | acc: 94.12%
+2026-07-18 18:59:30 | INFO     | models.trainer |   batch 200/391 | loss: 0.1730 | acc: 93.99%
+2026-07-18 18:59:46 | INFO     | models.trainer |   batch 300/391 | loss: 0.1803 | acc: 93.72%
+2026-07-18 19:00:00 | INFO     | models.trainer |   batch 391/391 | loss: 0.1839 | acc: 93.64%
+2026-07-18 19:00:00 | INFO     | models.trainer | Epoch 27/50 — evaluating on test set...
+2026-07-18 19:00:03 | INFO     | models.trainer | Epoch 27/50 summary | train: loss 0.1839, acc 93.64% | test: loss 0.3852, acc 88.42%
+2026-07-18 19:00:03 | INFO     | models.trainer | Epoch 28/50 — training (391 batches)...
+2026-07-18 19:00:19 | INFO     | models.trainer |   batch 100/391 | loss: 0.1616 | acc: 94.35%
+2026-07-18 19:00:34 | INFO     | models.trainer |   batch 200/391 | loss: 0.1724 | acc: 93.96%
+2026-07-18 19:00:50 | INFO     | models.trainer |   batch 300/391 | loss: 0.1765 | acc: 93.80%
+2026-07-18 19:01:04 | INFO     | models.trainer |   batch 391/391 | loss: 0.1792 | acc: 93.68%
+2026-07-18 19:01:04 | INFO     | models.trainer | Epoch 28/50 — evaluating on test set...
+2026-07-18 19:01:07 | INFO     | models.trainer | Epoch 28/50 summary | train: loss 0.1792, acc 93.68% | test: loss 0.3748, acc 89.04%
+2026-07-18 19:01:07 | INFO     | models.trainer | Epoch 29/50 — training (391 batches)...
+2026-07-18 19:01:23 | INFO     | models.trainer |   batch 100/391 | loss: 0.1779 | acc: 93.82%
+2026-07-18 19:01:38 | INFO     | models.trainer |   batch 200/391 | loss: 0.1783 | acc: 93.86%
+2026-07-18 19:01:53 | INFO     | models.trainer |   batch 300/391 | loss: 0.1799 | acc: 93.77%
+2026-07-18 19:02:07 | INFO     | models.trainer |   batch 391/391 | loss: 0.1801 | acc: 93.78%
+2026-07-18 19:02:07 | INFO     | models.trainer | Epoch 29/50 — evaluating on test set...
+2026-07-18 19:02:10 | INFO     | models.trainer | Epoch 29/50 summary | train: loss 0.1801, acc 93.78% | test: loss 0.3722, acc 89.01%
+2026-07-18 19:02:10 | INFO     | models.trainer | Epoch 30/50 — training (391 batches)...
+2026-07-18 19:02:25 | INFO     | models.trainer |   batch 100/391 | loss: 0.1495 | acc: 94.86%
+2026-07-18 19:02:40 | INFO     | models.trainer |   batch 200/391 | loss: 0.1623 | acc: 94.40%
+2026-07-18 19:02:55 | INFO     | models.trainer |   batch 300/391 | loss: 0.1681 | acc: 94.23%
+2026-07-18 19:03:09 | INFO     | models.trainer |   batch 391/391 | loss: 0.1709 | acc: 94.12%
+2026-07-18 19:03:09 | INFO     | models.trainer | Epoch 30/50 — evaluating on test set...
+2026-07-18 19:03:12 | INFO     | models.trainer | Epoch 30/50 summary | train: loss 0.1709, acc 94.12% | test: loss 0.3567, acc 89.39%
+2026-07-18 19:03:12 | INFO     | models.trainer | Epoch 31/50 — training (391 batches)...
+2026-07-18 19:03:27 | INFO     | models.trainer |   batch 100/391 | loss: 0.1537 | acc: 94.80%
+2026-07-18 19:03:42 | INFO     | models.trainer |   batch 200/391 | loss: 0.1628 | acc: 94.36%
+2026-07-18 19:03:57 | INFO     | models.trainer |   batch 300/391 | loss: 0.1643 | acc: 94.30%
+2026-07-18 19:04:10 | INFO     | models.trainer |   batch 391/391 | loss: 0.1684 | acc: 94.18%
+2026-07-18 19:04:10 | INFO     | models.trainer | Epoch 31/50 — evaluating on test set...
+2026-07-18 19:04:14 | INFO     | models.trainer | Epoch 31/50 summary | train: loss 0.1684, acc 94.18% | test: loss 0.3876, acc 88.34%
+2026-07-18 19:04:14 | INFO     | models.trainer | Epoch 32/50 — training (391 batches)...
+2026-07-18 19:04:29 | INFO     | models.trainer |   batch 100/391 | loss: 0.1537 | acc: 94.66%
+2026-07-18 19:04:44 | INFO     | models.trainer |   batch 200/391 | loss: 0.1640 | acc: 94.28%
+2026-07-18 19:04:59 | INFO     | models.trainer |   batch 300/391 | loss: 0.1650 | acc: 94.22%
+2026-07-18 19:05:12 | INFO     | models.trainer |   batch 391/391 | loss: 0.1683 | acc: 94.13%
+2026-07-18 19:05:12 | INFO     | models.trainer | Epoch 32/50 — evaluating on test set...
+2026-07-18 19:05:16 | INFO     | models.trainer | Epoch 32/50 summary | train: loss 0.1683, acc 94.13% | test: loss 0.3737, acc 89.24%
+2026-07-18 19:05:16 | INFO     | models.trainer | Epoch 33/50 — training (391 batches)...
+2026-07-18 19:05:30 | INFO     | models.trainer |   batch 100/391 | loss: 0.1483 | acc: 94.80%
+2026-07-18 19:05:45 | INFO     | models.trainer |   batch 200/391 | loss: 0.1498 | acc: 94.73%
+2026-07-18 19:06:00 | INFO     | models.trainer |   batch 300/391 | loss: 0.1559 | acc: 94.54%
+2026-07-18 19:06:14 | INFO     | models.trainer |   batch 391/391 | loss: 0.1590 | acc: 94.43%
+2026-07-18 19:06:14 | INFO     | models.trainer | Epoch 33/50 — evaluating on test set...
+2026-07-18 19:06:17 | INFO     | models.trainer | Epoch 33/50 summary | train: loss 0.1590, acc 94.43% | test: loss 0.3446, acc 90.01%
+2026-07-18 19:06:17 | INFO     | models.trainer |   -> new best model saved (90.01%)
+2026-07-18 19:06:17 | INFO     | models.trainer | Epoch 34/50 — training (391 batches)...
+2026-07-18 19:06:32 | INFO     | models.trainer |   batch 100/391 | loss: 0.1538 | acc: 94.35%
+2026-07-18 19:06:47 | INFO     | models.trainer |   batch 200/391 | loss: 0.1549 | acc: 94.44%
+2026-07-18 19:07:02 | INFO     | models.trainer |   batch 300/391 | loss: 0.1566 | acc: 94.46%
+2026-07-18 19:07:15 | INFO     | models.trainer |   batch 391/391 | loss: 0.1603 | acc: 94.39%
+2026-07-18 19:07:15 | INFO     | models.trainer | Epoch 34/50 — evaluating on test set...
+2026-07-18 19:07:18 | INFO     | models.trainer | Epoch 34/50 summary | train: loss 0.1603, acc 94.39% | test: loss 0.3330, acc 89.95%
+2026-07-18 19:07:18 | INFO     | models.trainer | Epoch 35/50 — training (391 batches)...
+2026-07-18 19:07:33 | INFO     | models.trainer |   batch 100/391 | loss: 0.1414 | acc: 95.15%
+2026-07-18 19:07:48 | INFO     | models.trainer |   batch 200/391 | loss: 0.1441 | acc: 95.07%
+2026-07-18 19:08:03 | INFO     | models.trainer |   batch 300/391 | loss: 0.1495 | acc: 94.88%
+2026-07-18 19:08:16 | INFO     | models.trainer |   batch 391/391 | loss: 0.1534 | acc: 94.71%
+2026-07-18 19:08:16 | INFO     | models.trainer | Epoch 35/50 — evaluating on test set...
+2026-07-18 19:08:20 | INFO     | models.trainer | Epoch 35/50 summary | train: loss 0.1534, acc 94.71% | test: loss 0.3190, acc 90.23%
+2026-07-18 19:08:20 | INFO     | models.trainer |   -> new best model saved (90.23%)
+2026-07-18 19:08:20 | INFO     | models.trainer | Epoch 36/50 — training (391 batches)...
+2026-07-18 19:08:35 | INFO     | models.trainer |   batch 100/391 | loss: 0.1285 | acc: 95.36%
+2026-07-18 19:08:50 | INFO     | models.trainer |   batch 200/391 | loss: 0.1359 | acc: 95.25%
+2026-07-18 19:09:04 | INFO     | models.trainer |   batch 300/391 | loss: 0.1443 | acc: 94.94%
+2026-07-18 19:09:18 | INFO     | models.trainer |   batch 391/391 | loss: 0.1506 | acc: 94.65%
+2026-07-18 19:09:18 | INFO     | models.trainer | Epoch 36/50 — evaluating on test set...
+2026-07-18 19:09:21 | INFO     | models.trainer | Epoch 36/50 summary | train: loss 0.1506, acc 94.65% | test: loss 0.3383, acc 90.08%
+2026-07-18 19:09:21 | INFO     | models.trainer | Epoch 37/50 — training (391 batches)...
+2026-07-18 19:09:36 | INFO     | models.trainer |   batch 100/391 | loss: 0.1385 | acc: 95.27%
+2026-07-18 19:09:51 | INFO     | models.trainer |   batch 200/391 | loss: 0.1454 | acc: 95.04%
+2026-07-18 19:10:06 | INFO     | models.trainer |   batch 300/391 | loss: 0.1489 | acc: 94.89%
+2026-07-18 19:10:19 | INFO     | models.trainer |   batch 391/391 | loss: 0.1544 | acc: 94.68%
+2026-07-18 19:10:19 | INFO     | models.trainer | Epoch 37/50 — evaluating on test set...
+2026-07-18 19:10:23 | INFO     | models.trainer | Epoch 37/50 summary | train: loss 0.1544, acc 94.68% | test: loss 0.3004, acc 90.75%
+2026-07-18 19:10:23 | INFO     | models.trainer |   -> new best model saved (90.75%)
+2026-07-18 19:10:23 | INFO     | models.trainer | Epoch 38/50 — training (391 batches)...
+2026-07-18 19:10:38 | INFO     | models.trainer |   batch 100/391 | loss: 0.1275 | acc: 95.57%
+2026-07-18 19:10:52 | INFO     | models.trainer |   batch 200/391 | loss: 0.1367 | acc: 95.35%
+2026-07-18 19:11:07 | INFO     | models.trainer |   batch 300/391 | loss: 0.1430 | acc: 95.17%
+2026-07-18 19:11:21 | INFO     | models.trainer |   batch 391/391 | loss: 0.1471 | acc: 95.05%
+2026-07-18 19:11:21 | INFO     | models.trainer | Epoch 38/50 — evaluating on test set...
+2026-07-18 19:11:24 | INFO     | models.trainer | Epoch 38/50 summary | train: loss 0.1471, acc 95.05% | test: loss 0.3367, acc 89.85%
+2026-07-18 19:11:24 | INFO     | models.trainer | Epoch 39/50 — training (391 batches)...
+2026-07-18 19:11:39 | INFO     | models.trainer |   batch 100/391 | loss: 0.1284 | acc: 95.84%
+2026-07-18 19:11:54 | INFO     | models.trainer |   batch 200/391 | loss: 0.1356 | acc: 95.46%
+2026-07-18 19:12:09 | INFO     | models.trainer |   batch 300/391 | loss: 0.1396 | acc: 95.26%
+2026-07-18 19:12:25 | INFO     | models.trainer |   batch 391/391 | loss: 0.1445 | acc: 95.06%
+2026-07-18 19:12:25 | INFO     | models.trainer | Epoch 39/50 — evaluating on test set...
+2026-07-18 19:12:29 | INFO     | models.trainer | Epoch 39/50 summary | train: loss 0.1445, acc 95.06% | test: loss 0.3263, acc 90.29%
+2026-07-18 19:12:29 | INFO     | models.trainer | Epoch 40/50 — training (391 batches)...
+2026-07-18 19:12:46 | INFO     | models.trainer |   batch 100/391 | loss: 0.1308 | acc: 95.53%
+2026-07-18 19:13:03 | INFO     | models.trainer |   batch 200/391 | loss: 0.1324 | acc: 95.35%
+2026-07-18 19:13:21 | INFO     | models.trainer |   batch 300/391 | loss: 0.1382 | acc: 95.17%
+2026-07-18 19:13:36 | INFO     | models.trainer |   batch 391/391 | loss: 0.1396 | acc: 95.16%
+2026-07-18 19:13:36 | INFO     | models.trainer | Epoch 40/50 — evaluating on test set...
+2026-07-18 19:13:40 | INFO     | models.trainer | Epoch 40/50 summary | train: loss 0.1396, acc 95.16% | test: loss 0.3556, acc 89.85%
+2026-07-18 19:13:40 | INFO     | models.trainer | Epoch 41/50 — training (391 batches)...
+2026-07-18 19:13:58 | INFO     | models.trainer |   batch 100/391 | loss: 0.1285 | acc: 95.70%
+2026-07-18 19:14:15 | INFO     | models.trainer |   batch 200/391 | loss: 0.1405 | acc: 95.08%
+2026-07-18 19:14:32 | INFO     | models.trainer |   batch 300/391 | loss: 0.1420 | acc: 95.03%
+2026-07-18 19:14:48 | INFO     | models.trainer |   batch 391/391 | loss: 0.1436 | acc: 94.94%
+2026-07-18 19:14:48 | INFO     | models.trainer | Epoch 41/50 — evaluating on test set...
+2026-07-18 19:14:52 | INFO     | models.trainer | Epoch 41/50 summary | train: loss 0.1436, acc 94.94% | test: loss 0.3852, acc 89.23%
+2026-07-18 19:14:52 | INFO     | models.trainer | Epoch 42/50 — training (391 batches)...
+2026-07-18 19:15:09 | INFO     | models.trainer |   batch 100/391 | loss: 0.1272 | acc: 95.66%
+2026-07-18 19:15:26 | INFO     | models.trainer |   batch 200/391 | loss: 0.1305 | acc: 95.49%
+2026-07-18 19:15:44 | INFO     | models.trainer |   batch 300/391 | loss: 0.1368 | acc: 95.30%
+2026-07-18 19:15:59 | INFO     | models.trainer |   batch 391/391 | loss: 0.1415 | acc: 95.11%
+2026-07-18 19:15:59 | INFO     | models.trainer | Epoch 42/50 — evaluating on test set...
+2026-07-18 19:16:03 | INFO     | models.trainer | Epoch 42/50 summary | train: loss 0.1415, acc 95.11% | test: loss 0.3488, acc 89.65%
+2026-07-18 19:16:03 | INFO     | models.trainer | Epoch 43/50 — training (391 batches)...
+2026-07-18 19:16:21 | INFO     | models.trainer |   batch 100/391 | loss: 0.1343 | acc: 95.36%
+2026-07-18 19:16:38 | INFO     | models.trainer |   batch 200/391 | loss: 0.1317 | acc: 95.42%
+2026-07-18 19:16:55 | INFO     | models.trainer |   batch 300/391 | loss: 0.1365 | acc: 95.22%
+2026-07-18 19:17:11 | INFO     | models.trainer |   batch 391/391 | loss: 0.1394 | acc: 95.10%
+2026-07-18 19:17:11 | INFO     | models.trainer | Epoch 43/50 — evaluating on test set...
+2026-07-18 19:17:15 | INFO     | models.trainer | Epoch 43/50 summary | train: loss 0.1394, acc 95.10% | test: loss 0.3463, acc 90.23%
+2026-07-18 19:17:15 | INFO     | models.trainer | Epoch 44/50 — training (391 batches)...
+2026-07-18 19:17:32 | INFO     | models.trainer |   batch 100/391 | loss: 0.1266 | acc: 95.62%
+2026-07-18 19:17:50 | INFO     | models.trainer |   batch 200/391 | loss: 0.1305 | acc: 95.48%
+2026-07-18 19:18:07 | INFO     | models.trainer |   batch 300/391 | loss: 0.1341 | acc: 95.35%
+2026-07-18 19:18:23 | INFO     | models.trainer |   batch 391/391 | loss: 0.1367 | acc: 95.24%
+2026-07-18 19:18:23 | INFO     | models.trainer | Epoch 44/50 — evaluating on test set...
+2026-07-18 19:18:26 | INFO     | models.trainer | Epoch 44/50 summary | train: loss 0.1367, acc 95.24% | test: loss 0.3358, acc 90.42%
+2026-07-18 19:18:26 | INFO     | models.trainer | Epoch 45/50 — training (391 batches)...
+2026-07-18 19:18:44 | INFO     | models.trainer |   batch 100/391 | loss: 0.1232 | acc: 95.70%
+2026-07-18 19:19:01 | INFO     | models.trainer |   batch 200/391 | loss: 0.1298 | acc: 95.51%
+2026-07-18 19:19:18 | INFO     | models.trainer |   batch 300/391 | loss: 0.1319 | acc: 95.45%
+2026-07-18 19:19:34 | INFO     | models.trainer |   batch 391/391 | loss: 0.1364 | acc: 95.33%
+2026-07-18 19:19:34 | INFO     | models.trainer | Epoch 45/50 — evaluating on test set...
+2026-07-18 19:19:38 | INFO     | models.trainer | Epoch 45/50 summary | train: loss 0.1364, acc 95.33% | test: loss 0.4024, acc 88.91%
+2026-07-18 19:19:38 | INFO     | models.trainer | Epoch 46/50 — training (391 batches)...
+2026-07-18 19:19:55 | INFO     | models.trainer |   batch 100/391 | loss: 0.1148 | acc: 96.00%
+2026-07-18 19:20:12 | INFO     | models.trainer |   batch 200/391 | loss: 0.1241 | acc: 95.69%
+2026-07-18 19:20:30 | INFO     | models.trainer |   batch 300/391 | loss: 0.1285 | acc: 95.53%
+2026-07-18 19:20:45 | INFO     | models.trainer |   batch 391/391 | loss: 0.1309 | acc: 95.48%
+2026-07-18 19:20:45 | INFO     | models.trainer | Epoch 46/50 — evaluating on test set...
+2026-07-18 19:20:49 | INFO     | models.trainer | Epoch 46/50 summary | train: loss 0.1309, acc 95.48% | test: loss 0.4077, acc 88.91%
+2026-07-18 19:20:49 | INFO     | models.trainer | Epoch 47/50 — training (391 batches)...
+2026-07-18 19:21:07 | INFO     | models.trainer |   batch 100/391 | loss: 0.1179 | acc: 95.91%
+2026-07-18 19:21:24 | INFO     | models.trainer |   batch 200/391 | loss: 0.1211 | acc: 95.71%
+2026-07-18 19:21:41 | INFO     | models.trainer |   batch 300/391 | loss: 0.1277 | acc: 95.49%
+2026-07-18 19:21:57 | INFO     | models.trainer |   batch 391/391 | loss: 0.1296 | acc: 95.40%
+2026-07-18 19:21:57 | INFO     | models.trainer | Epoch 47/50 — evaluating on test set...
+2026-07-18 19:22:01 | INFO     | models.trainer | Epoch 47/50 summary | train: loss 0.1296, acc 95.40% | test: loss 0.3480, acc 89.94%
+2026-07-18 19:22:01 | INFO     | models.trainer | Epoch 48/50 — training (391 batches)...
+2026-07-18 19:22:18 | INFO     | models.trainer |   batch 100/391 | loss: 0.1160 | acc: 96.13%
+2026-07-18 19:22:36 | INFO     | models.trainer |   batch 200/391 | loss: 0.1283 | acc: 95.61%
+2026-07-18 19:22:53 | INFO     | models.trainer |   batch 300/391 | loss: 0.1343 | acc: 95.38%
+2026-07-18 19:23:09 | INFO     | models.trainer |   batch 391/391 | loss: 0.1368 | acc: 95.29%
+2026-07-18 19:23:09 | INFO     | models.trainer | Epoch 48/50 — evaluating on test set...
+2026-07-18 19:23:12 | INFO     | models.trainer | Epoch 48/50 summary | train: loss 0.1368, acc 95.29% | test: loss 0.3210, acc 90.88%
+2026-07-18 19:23:12 | INFO     | models.trainer |   -> new best model saved (90.88%)
+2026-07-18 19:23:12 | INFO     | models.trainer | Epoch 49/50 — training (391 batches)...
+2026-07-18 19:23:30 | INFO     | models.trainer |   batch 100/391 | loss: 0.1162 | acc: 95.87%
+2026-07-18 19:23:47 | INFO     | models.trainer |   batch 200/391 | loss: 0.1238 | acc: 95.63%
+2026-07-18 19:24:04 | INFO     | models.trainer |   batch 300/391 | loss: 0.1243 | acc: 95.62%
+2026-07-18 19:24:20 | INFO     | models.trainer |   batch 391/391 | loss: 0.1265 | acc: 95.54%
+2026-07-18 19:24:20 | INFO     | models.trainer | Epoch 49/50 — evaluating on test set...
+2026-07-18 19:24:24 | INFO     | models.trainer | Epoch 49/50 summary | train: loss 0.1265, acc 95.54% | test: loss 0.3476, acc 90.20%
+2026-07-18 19:24:24 | INFO     | models.trainer | Epoch 50/50 — training (391 batches)...
+2026-07-18 19:24:41 | INFO     | models.trainer |   batch 100/391 | loss: 0.1187 | acc: 95.97%
+2026-07-18 19:24:59 | INFO     | models.trainer |   batch 200/391 | loss: 0.1208 | acc: 95.95%
+2026-07-18 19:25:16 | INFO     | models.trainer |   batch 300/391 | loss: 0.1262 | acc: 95.75%
+2026-07-18 19:25:32 | INFO     | models.trainer |   batch 391/391 | loss: 0.1289 | acc: 95.63%
+2026-07-18 19:25:32 | INFO     | models.trainer | Epoch 50/50 — evaluating on test set...
+2026-07-18 19:25:35 | INFO     | models.trainer | Epoch 50/50 summary | train: loss 0.1289, acc 95.63% | test: loss 0.3373, acc 90.42%
+2026-07-18 19:25:35 | INFO     | models.trainer | Done. Best test accuracy: 90.88%
+2026-07-18 19:25:35 | INFO     | train | Training finished. Best test accuracy: 90.88%
+2026-07-18 19:25:35 | INFO     | train | Checkpoint saved at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth

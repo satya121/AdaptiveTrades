@@ -1,0 +1,47 @@
+{
+  "dataset": "cifar10",
+  "num_classes": 10,
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "train_samples": 50000,
+  "test_samples": 10000,
+  "batch_size": 128,
+  "train_batch_shape": [
+    128,
+    3,
+    32,
+    32
+  ],
+  "test_batch_shape": [
+    128,
+    3,
+    32,
+    32
+  ],
+  "train_label_range": [
+    0,
+    9
+  ],
+  "test_label_range": [
+    0,
+    9
+  ],
+  "sample_train_labels": [
+    "frog",
+    "airplane",
+    "deer",
+    "automobile",
+    "bird"
+  ],
+  "sample_grid_path": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/graphs/cifar10_sample_grid.png"
+}

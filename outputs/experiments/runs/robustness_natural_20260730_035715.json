@@ -1,0 +1,44 @@
+{
+  "checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth",
+  "model_type": "natural",
+  "checkpoint_epoch": 48,
+  "checkpoint_metadata": {
+    "defense_method": null,
+    "clean_test_accuracy_at_save": 90.88
+  },
+  "device": "mps",
+  "timestamp": "2026-07-30T03:57:15.467643+00:00",
+  "evaluation_attack": {
+    "fgsm_epsilon": 0.031,
+    "pgd_epsilon": 0.031,
+    "pgd_alpha": 0.007,
+    "pgd_steps": 20,
+    "pgd_restarts": 5,
+    "random_start": true
+  },
+  "asr_definition": "fooled_among_clean_correct",
+  "evaluation_scope": "subset",
+  "clean": {
+    "accuracy": 91.41,
+    "precision": 0.9152,
+    "recall": 0.913,
+    "f1": 0.9133
+  },
+  "fgsm": {
+    "adversarial_accuracy": 5.47,
+    "asr": 94.02,
+    "precision": 0.0941,
+    "recall": 0.0528,
+    "f1": 0.0509
+  },
+  "pgd": {
+    "adversarial_accuracy": 0.0,
+    "asr": 100.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "num_test_samples": 256,
+  "evaluation_seconds": 28.1,
+  "max_parameter_difference": 0.0
+}

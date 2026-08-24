@@ -8,10 +8,5 @@ venv/
 # macOS
 .DS_Store
 
-# CIFAR-10 (download manually — see data/download.py)
+# Archive exceeds GitHub's 100 MB file limit; extracted batches are committed instead
 data/cifar-10/cifar-10-python.tar.gz
-data/cifar-10/cifar-10-batches-py/
-
-# Generated outputs (checkpoints, logs, results, graphs)
-outputs/*
-!outputs/**/.gitkeep

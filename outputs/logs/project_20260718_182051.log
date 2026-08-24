@@ -1,0 +1,5 @@
+2026-07-18 18:20:51 | INFO     | utils.seed | Random seed set to 42
+2026-07-18 18:20:51 | INFO     | verify_data | Starting data loading verification (Step 2.5)...
+2026-07-18 18:20:52 | ERROR    | verify_data | Invalid or incomplete archive (162.6 MB, expected ~163 MB).
+Delete /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-python.tar.gz and download again from:
+  https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz

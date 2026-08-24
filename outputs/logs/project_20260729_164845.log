@@ -1,0 +1,20 @@
+2026-07-29 16:48:45 | INFO     | utils.seed | Random seed set to 42
+2026-07-29 16:48:45 | INFO     | utils.device | Using device: mps
+2026-07-29 16:48:45 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-29 16:48:46 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-29 16:48:46 | INFO     | attack | Loaded checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth
+2026-07-29 16:48:46 | INFO     | attacks.run_attacks | Running FGSM attack...
+2026-07-29 16:48:51 | INFO     | attacks.run_attacks |   batch 20/79
+2026-07-29 16:48:56 | INFO     | attacks.run_attacks |   batch 40/79
+2026-07-29 16:49:00 | INFO     | attacks.run_attacks |   batch 60/79
+2026-07-29 16:49:04 | INFO     | attacks.run_attacks |   batch 79/79
+2026-07-29 16:49:04 | INFO     | attacks.run_attacks | FGSM | clean acc: 90.98% | adv acc: 5.72% | ASR: 93.72%
+2026-07-29 16:49:04 | INFO     | attack | Confusion matrix saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/graphs/confusion_matrix_fgsm.png
+2026-07-29 16:49:04 | INFO     | attacks.run_attacks | Running PGD attack...
+2026-07-29 16:49:33 | INFO     | attacks.run_attacks |   batch 20/79
+2026-07-29 16:50:01 | INFO     | attacks.run_attacks |   batch 40/79
+2026-07-29 16:50:30 | INFO     | attacks.run_attacks |   batch 60/79
+2026-07-29 16:50:56 | INFO     | attacks.run_attacks |   batch 79/79
+2026-07-29 16:50:56 | INFO     | attacks.run_attacks | PGD | clean acc: 91.01% | adv acc: 0.00% | ASR: 100.00%
+2026-07-29 16:50:56 | INFO     | attack | Confusion matrix saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/graphs/confusion_matrix_pgd.png
+2026-07-29 16:50:56 | INFO     | attack | Attack results saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/results/attack_results.json

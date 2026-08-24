@@ -1,0 +1,10 @@
+2026-07-20 22:12:15 | INFO     | utils.seed | Random seed set to 42
+2026-07-20 22:12:15 | INFO     | utils.device | Using device: mps
+2026-07-20 22:12:15 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-20 22:12:16 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-20 22:12:16 | INFO     | evaluate | Loaded checkpoint: /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth (epoch 48, acc 90.88%)
+2026-07-20 22:12:16 | INFO     | evaluation.evaluator | Running evaluation on test set...
+2026-07-20 22:12:20 | INFO     | evaluation.evaluator | Accuracy: 90.88%
+2026-07-20 22:12:20 | INFO     | evaluation.evaluator | Precision: 0.9095 | Recall: 0.9088 | F1: 0.9086
+2026-07-20 22:12:20 | INFO     | evaluate | Results saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/results/baseline.json
+2026-07-20 22:12:20 | INFO     | evaluate | Confusion matrix saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/graphs/confusion_matrix_baseline.png

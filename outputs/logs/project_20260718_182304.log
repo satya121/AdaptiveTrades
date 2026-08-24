@@ -1,0 +1,19 @@
+2026-07-18 18:23:04 | INFO     | utils.seed | Random seed set to 42
+2026-07-18 18:23:04 | INFO     | verify_data | Starting data loading verification (Step 2.5)...
+2026-07-18 18:23:05 | INFO     | data.download | Extracting CIFAR-10 from /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-python.tar.gz ...
+2026-07-18 18:23:05 | INFO     | data.download | CIFAR-10 ready at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-18 18:23:06 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-18 18:23:06 | INFO     | data.dataset | Data verification passed.
+2026-07-18 18:23:06 | INFO     | data.dataset | Train samples: 50000 | Test samples: 10000
+2026-07-18 18:23:06 | INFO     | data.dataset | Train batch shape: [128, 3, 32, 32]
+2026-07-18 18:23:06 | INFO     | data.dataset | Test batch shape: [128, 3, 32, 32]
+2026-07-18 18:23:06 | INFO     | data.dataset | Sample train labels: ['frog', 'airplane', 'deer', 'automobile', 'bird']
+2026-07-18 18:23:13 | WARNING  | matplotlib.font_manager | Matplotlib is building the font cache; this may take a moment.
+2026-07-18 18:23:19 | INFO     | matplotlib.font_manager | Failed to extract font properties from /System/Library/Fonts/Apple Color Emoji.ttc: Non-scalable fonts are not supported
+2026-07-18 18:23:19 | INFO     | matplotlib.font_manager | Failed to extract font properties from /System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc: FT_Open_Face (ft2font.cpp line 200) failed with error 0x02: unknown file format
+2026-07-18 18:23:19 | INFO     | matplotlib.font_manager | Failed to extract font properties from /System/Library/Fonts/Supplemental/NISC18030.ttf: Non-scalable fonts are not supported
+2026-07-18 18:23:19 | INFO     | matplotlib.font_manager | Failed to extract font properties from /System/Library/Fonts/LastResort.otf: tuple indices must be integers or slices, not str
+2026-07-18 18:23:19 | INFO     | matplotlib.font_manager | generated new fontManager
+2026-07-18 18:23:20 | INFO     | data.dataset | Sample grid saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/graphs/cifar10_sample_grid.png
+2026-07-18 18:23:20 | INFO     | verify_data | Verification report saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/results/data_verification.json
+2026-07-18 18:23:20 | INFO     | verify_data | Data module is ready. Next step: implement models (Step 3).

@@ -1,0 +1,5 @@
+2026-07-18 17:47:41 | INFO     | utils.seed | Random seed set to 42
+2026-07-18 17:47:41 | INFO     | verify_data | Starting data loading verification (Step 2.5)...
+2026-07-18 17:47:41 | INFO     | verify_data | First run downloads CIFAR-10 (~163 MB). If it stops, re-run — download resumes.
+2026-07-18 17:47:41 | INFO     | data.download | Downloading CIFAR-10 (~163 MB). You can stop and re-run to resume.
+2026-07-18 17:47:41 | INFO     | data.download | Running: curl -C - (resume enabled)

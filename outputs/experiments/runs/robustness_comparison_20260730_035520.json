@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-07-30T03:55:20.901545+00:00",
+  "evaluation_attack": {
+    "fgsm_epsilon": 0.031,
+    "pgd_epsilon": 0.031,
+    "pgd_alpha": 0.007,
+    "pgd_steps": 20,
+    "pgd_restarts": 5,
+    "random_start": true
+  },
+  "asr_definition": "fooled_among_clean_correct",
+  "models": [
+    {
+      "model_type": "natural",
+      "checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_cifar10.pth",
+      "evaluation_scope": "subset",
+      "clean_accuracy": 91.41,
+      "fgsm_adversarial_accuracy": 5.47,
+      "fgsm_asr": 94.02,
+      "pgd_adversarial_accuracy": 0.0,
+      "pgd_asr": 100.0,
+      "evaluation_seconds": 29.4
+    },
+    {
+      "model_type": "adversarial_training",
+      "checkpoint": "/Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/checkpoints/resnet18_at.pth",
+      "evaluation_scope": "subset",
+      "clean_accuracy": 77.73,
+      "fgsm_adversarial_accuracy": 48.05,
+      "fgsm_asr": 38.19,
+      "pgd_adversarial_accuracy": 42.58,
+      "pgd_asr": 45.23,
+      "evaluation_seconds": 27.4
+    }
+  ]
+}

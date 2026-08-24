@@ -1,0 +1,7 @@
+2026-07-20 22:22:58 | INFO     | utils.seed | Random seed set to 42
+2026-07-20 22:22:58 | INFO     | utils.device | Using device: mps
+2026-07-20 22:22:58 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-20 22:22:59 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-20 22:22:59 | INFO     | save_adv_samples | Generating FGSM and PGD samples...
+2026-07-20 22:23:06 | INFO     | save_adv_samples | Saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/adversarial_samples/clean_vs_adversarial.png
+2026-07-20 22:23:06 | INFO     | save_adv_samples | Open the PNG to compare clean (row 1), FGSM (row 2), PGD (row 3)

@@ -1,0 +1,22 @@
+2026-07-30 14:26:41 | INFO     | utils.seed | Random seed set to 42
+2026-07-30 14:26:41 | INFO     | utils.device | Using device: cpu
+2026-07-30 14:26:41 | WARNING  | evaluate_robustness | Subset verification mode: max_batches=1 (NOT a final dissertation result)
+2026-07-30 14:26:41 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-30 14:26:42 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-30 14:26:42 | INFO     | evaluate_robustness | Loaded checkpoint: outputs/checkpoints/resnet18_cifar10.pth (epoch 48, saved acc 90.88%)
+2026-07-30 14:26:42 | INFO     | evaluation.robustness | Evaluating clean accuracy (subset)...
+2026-07-30 14:26:42 | INFO     | evaluation.robustness | Running FGSM robustness evaluation...
+2026-07-30 14:26:45 | INFO     | evaluation.robustness |   FGSM batch 1/1
+2026-07-30 14:26:45 | INFO     | evaluation.robustness | Running PGD robustness evaluation...
+2026-07-30 14:29:50 | INFO     | evaluation.robustness |   PGD batch 1/1
+2026-07-30 14:29:50 | INFO     | evaluate_robustness | Robustness result saved to /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/outputs/experiments/runs/robustness_natural_20260730_085950.json
+2026-07-30 14:29:50 | INFO     | data.download | CIFAR-10 already present at /Users/satsatya/Desktop/Mtech/Dissertation/adversarial-defense/data/cifar-10/cifar-10-batches-py
+2026-07-30 14:29:51 | INFO     | data.dataset | CIFAR-10 loaded — train: 50000 samples, test: 10000 samples
+2026-07-30 14:29:51 | INFO     | evaluation.robustness | Running PGD robustness evaluation...
+2026-07-30 14:30:30 | INFO     | evaluation.robustness |   PGD batch 1/1
+2026-07-30 14:30:30 | INFO     | evaluation.robustness | Running PGD robustness evaluation...
+2026-07-30 14:33:23 | INFO     | evaluation.robustness |   PGD batch 1/1
+2026-07-30 14:33:23 | INFO     | evaluation.robustness | Running PGD robustness evaluation...
+2026-07-30 14:33:41 | INFO     | evaluation.robustness |   PGD batch 1/1
+2026-07-30 14:33:41 | INFO     | evaluate_robustness | Attack strength check: PGD-20x1=0.00%, PGD-20x5=0.00% (multi-restart OK=True)
+2026-07-30 14:33:41 | INFO     | evaluate_robustness | Sanity check: PGD-10x1=0.00%, PGD-20x1=0.00% (lower/equal expected, not strict)
