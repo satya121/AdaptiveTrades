@@ -1,0 +1,134 @@
+# Adversarial Defense Framework — Main Configuration
+
+seed: 42
+device: auto  # auto | mps | cuda | cpu
+
+paths:
+  data: data/cifar-10
+  checkpoints: outputs/checkpoints
+  adversarial_samples: outputs/adversarial_samples
+  graphs: outputs/graphs
+  results: outputs/results
+  logs: outputs/logs
+  experiments: outputs/experiments
+
+data:
+  dataset: cifar10
+  batch_size: 128
+  num_workers: 2
+  normalization:
+    mean: [0.4914, 0.4822, 0.4465]
+    std: [0.2470, 0.2435, 0.2616]
+
+model:
+  name: resnet18
+  num_classes: 10
+
+training:
+  epochs: 50
+  lr: 0.001
+  weight_decay: 0.0001
+  checkpoint_name: resnet18_cifar10.pth
+
+# Verified baseline attack config — used by attack.py, detect.py, save_adv_samples.py
+attack:
+  fgsm_epsilon: 0.031
+  pgd_epsilon: 0.031
+  pgd_alpha: 0.007
+  pgd_steps: 10
+  random_start: false
+  pgd_restarts: 1
+
+# Used ONLY during defense training (Phase 2+)
+training_attack:
+  pgd_epsilon: 0.031
+  pgd_alpha: 0.007
+  pgd_steps: 10
+  random_start: true
+  pgd_restarts: 1
+
+# Used ONLY by robustness evaluation (Phase 3+)
+evaluation_attack:
+  fgsm_epsilon: 0.031
+  pgd_epsilon: 0.031
+  pgd_alpha: 0.007
+  pgd_steps: 20
+  random_start: true
+  pgd_restarts: 5
+
+defense:
+  methods:
+    - adversarial_training
+    - trades
+
+  adversarial_training:
+    epochs: 30
+    lr: 0.001
+    weight_decay: 0.0001
+    init_checkpoint: null
+    checkpoint_name: resnet18_at.pth
+    checkpoint_name_last: resnet18_at_last.pth
+    log_every: 100
+    eval_every: 1
+    robust_proxy_every: 5
+    robust_proxy_samples: 1000
+    scheduler:
+      enabled: true
+      type: step
+      step_size: 10
+      gamma: 0.1
+
+  trades:
+    epochs: 30
+    lr: 0.001
+    weight_decay: 0.0001
+    beta_mode: fixed  # fixed | adaptive
+    beta_values:
+      - 1.0
+      - 6.0
+      - 10.0
+    init_checkpoint: null
+    checkpoint_name_template: "resnet18_trades_beta{beta}.pth"
+    checkpoint_name_last_template: "resnet18_trades_beta{beta}_last.pth"
+    log_every: 100
+    eval_every: 1
+    robust_proxy_every: 5
+    robust_proxy_samples: 1000
+    scheduler:
+      enabled: true
+      type: step
+      step_size: 10
+      gamma: 0.1
+    adaptive:
+      initial_beta: 4.0
+      beta_min: 1.0
+      beta_max: 10.0
+      ema_alpha: 0.3
+      controller_gain: 4.0
+      max_beta_delta: 0.5
+      warmup_epochs: 5
+      target_strategy: manual  # manual | derived
+      target_ratio: 0.23
+      derived_target_ratio: 0.26
+      checkpoint_name: resnet18_trades_adaptive_beta4_target023_best.pth
+      checkpoint_name_last: resnet18_trades_adaptive_beta4_target023_last.pth
+
+detection:
+  method: mahalanobis
+  train_samples: 5000
+  target_fpr: 0.05
+  covariance_reg: 0.001
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1
+    - asr
+    - confusion_matrix
+
+logging:
+  level: INFO
+  console: true
+  file: true

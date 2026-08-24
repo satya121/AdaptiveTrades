@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# CIFAR-10 (download manually — see data/download.py)
+data/cifar-10/cifar-10-python.tar.gz
+data/cifar-10/cifar-10-batches-py/
+
+# Generated outputs (checkpoints, logs, results, graphs)
+outputs/*
+!outputs/**/.gitkeep
